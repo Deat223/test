@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cgjj2bmatef67"]
+
+[ext_resource type="Script" uid="uid://dq6hi1qdcdrhh" path="res://scripts/player.gd" id="1_3vyb7"]
+[ext_resource type="Script" uid="uid://cn0e0kdyhuprm" path="res://scripts/inventory.gd" id="2_g2els"]
+[ext_resource type="PackedScene" uid="uid://d1se7g3k1bwri" path="res://assets/3d_assets/slingshot.glb" id="3_qhqgy"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_6pstb"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_6pstb"]
+
+[node name="player" type="CharacterBody3D" unique_id=2145407539 groups=["player"]]
+script = ExtResource("1_3vyb7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1786505602]
+shape = SubResource("CapsuleShape3D_6pstb")
+
+[node name="neck" type="Node3D" parent="." unique_id=2143008846]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5023329, 0)
+
+[node name="Camera3D" type="Camera3D" parent="neck" unique_id=156217067]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1187246551]
+mesh = SubResource("CapsuleMesh_6pstb")
+
+[node name="inventory" type="Node" parent="." unique_id=1846536802]
+script = ExtResource("2_g2els")
+
+[node name="slingshot" type="Node3D" parent="." unique_id=1975627194]
+
+[node name="slingshot" parent="slingshot" unique_id=1915916445 instance=ExtResource("3_qhqgy")]

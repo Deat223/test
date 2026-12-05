@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cb66mer2nv0yc"]
+
+[ext_resource type="PackedScene" uid="uid://dha0tgmhgnjoe" path="res://scenes/levels/level_small.tscn" id="1_ugcn1"]
+[ext_resource type="PackedScene" uid="uid://t10vcprm0byb" path="res://assets/3d_assets/KayKit_Prototype_Bits_1.1_FREE/KayKit_Prototype_Bits_1.1_FREE/Assets/gltf/target_stand_B.gltf" id="11_t4txi"]
+[ext_resource type="PackedScene" uid="uid://ckma8caaqx5jd" path="res://scenes/button.tscn" id="12_apo5x"]
+
+[node name="level_3" unique_id=1292004734 instance=ExtResource("1_ugcn1")]
+
+[node name="door" parent="world/objects" parent_id_path=PackedInt32Array(119154484) index="0" unique_id=950956099]
+button_num = 1
+
+[node name="front_text" parent="text_board" parent_id_path=PackedInt32Array(1173148605) index="1" unique_id=1764758555]
+text = "You Have Now Unlocked A New Type Of Ball.
+-----
+You Unlocked The Slow Ball.
+-----
+It Works The Same As The Fast Ball But Just... Slower."
+width = 363.35
+
+[node name="back_text" parent="text_board" parent_id_path=PackedInt32Array(1173148605) index="2" unique_id=1174956832]
+text = "Press [2] On Your Keyboard To Equip The Slow Ball And Shoot The Bullet"
+
+[node name="target_stand_B2" parent="." index="5" unique_id=608400882 instance=ExtResource("11_t4txi")]
+transform = Transform3D(0.89191246, 0, 0.45220813, 0, 1, 0, -0.45220813, 0, 0.89191246, -1.7566521, -0.01275444, -0.15072107)
+
+[node name="button" parent="target_stand_B2" index="1" unique_id=1176269185 instance=ExtResource("12_apo5x")]
+transform = Transform3D(-4.5773874e-10, 0.01047188, -0.99994516, -1, -4.371139e-08, 0, -4.3708997e-08, 0.99994516, 0.01047188, 0.00884521, 1.5071212, 0.18401521)
+
+[editable path="deco2/tileLarge_forest_gltf"]

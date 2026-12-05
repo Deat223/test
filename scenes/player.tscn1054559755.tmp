@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://cgjj2bmatef67"]
+
+[ext_resource type="Script" uid="uid://dq6hi1qdcdrhh" path="res://scripts/player.gd" id="1_3vyb7"]
+[ext_resource type="Script" uid="uid://c0d3xfjbchbo5" path="res://scripts/slingshot.gd" id="2_dqkch"]
+[ext_resource type="Script" uid="uid://cn0e0kdyhuprm" path="res://scripts/ui_control.gd" id="2_g2els"]
+[ext_resource type="PackedScene" uid="uid://d1se7g3k1bwri" path="res://assets/3d_assets/slingshot.glb" id="3_qhqgy"]
+[ext_resource type="Texture2D" uid="uid://dh7tbivs1tqx4" path="res://assets/2d_assets/bullet_type_ui.png" id="5_qlg0r"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_6pstb"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_6pstb"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_6pstb"]
+
+[node name="player" type="CharacterBody3D" unique_id=2145407539 groups=["player"]]
+script = ExtResource("1_3vyb7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1786505602]
+shape = SubResource("CapsuleShape3D_6pstb")
+
+[node name="neck" type="Node3D" parent="." unique_id=2143008846]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5023329, 0)
+
+[node name="Camera3D" type="Camera3D" parent="neck" unique_id=156217067]
+
+[node name="cameraray" type="RayCast3D" parent="neck/Camera3D" unique_id=1186586609]
+target_position = Vector3(0, 0, -1000)
+
+[node name="slingshot" type="Node3D" parent="neck" unique_id=1975627194]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.042530537, -0.5413187, 0)
+script = ExtResource("2_dqkch")
+
+[node name="slingshot" parent="neck/slingshot" unique_id=1915916445 instance=ExtResource("3_qhqgy")]
+transform = Transform3D(0.035, 0, 0, 0, 0.035, 0, 0, 0, 0.035, 0.5042572, 0.08096349, -0.5920799)
+
+[node name="bullet_spawnPoint" type="Marker3D" parent="neck/slingshot" unique_id=2144889702]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5054725, 0.48030257, -0.59800607)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1187246551]
+mesh = SubResource("CapsuleMesh_6pstb")
+
+[node name="ui_control" type="Node2D" parent="." unique_id=143323676]
+script = ExtResource("2_g2els")
+
+[node name="crosshair" type="CanvasLayer" parent="." unique_id=275143222]
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="crosshair" unique_id=517250377]
+scale = Vector2(4, 4)
+mesh = SubResource("SphereMesh_6pstb")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1169217335]
+
+[node name="fast_icon" type="Sprite2D" parent="UI" unique_id=729998507]
+position = Vector2(40, 608)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_qlg0r")
+region_enabled = true
+region_rect = Rect2(0, 0, 128, 128)
+
+[node name="slow_icon" type="Sprite2D" parent="UI" unique_id=389084117]
+position = Vector2(112, 608)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_qlg0r")
+region_enabled = true
+region_rect = Rect2(128, 0, 128, 128)
+
+[node name="breaker_icon" type="Sprite2D" parent="UI" unique_id=1044904166]
+position = Vector2(184, 608)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_qlg0r")
+region_enabled = true
+region_rect = Rect2(256, 0, 128, 128)
+
+[node name="normal_icon" type="Sprite2D" parent="UI" unique_id=518252711]
+position = Vector2(256, 608)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_qlg0r")
+region_enabled = true
+region_rect = Rect2(384, 0, 128, 128)

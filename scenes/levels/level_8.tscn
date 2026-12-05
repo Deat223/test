@@ -1,0 +1,259 @@
+[gd_scene format=3 uid="uid://bphii17d33c3p"]
+
+[ext_resource type="PackedScene" uid="uid://dha0tgmhgnjoe" path="res://scenes/levels/level_small.tscn" id="1_aq65u"]
+[ext_resource type="PackedScene" uid="uid://dcqlge6a038cf" path="res://assets/3d_assets/KayKit_Prototype_Bits_1.1_FREE/KayKit_Prototype_Bits_1.1_FREE/Assets/gltf/Floor.gltf" id="2_irbrv"]
+[ext_resource type="PackedScene" uid="uid://ckma8caaqx5jd" path="res://scenes/button.tscn" id="3_805pq"]
+
+[node name="level_8" unique_id=1292004734 instance=ExtResource("1_aq65u")]
+
+[node name="door" parent="world/objects" parent_id_path=PackedInt32Array(119154484) index="0" unique_id=950956099]
+button_num = 40
+
+[node name="Floor12" parent="deco" parent_id_path=PackedInt32Array(159336045) index="16" unique_id=787695869 instance=ExtResource("2_irbrv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.910717, 3.9757662, 7)
+
+[node name="Floor13" parent="deco" parent_id_path=PackedInt32Array(159336045) index="17" unique_id=2042524997 instance=ExtResource("2_irbrv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.910717, 3.9757662, 3)
+
+[node name="Floor14" parent="deco" parent_id_path=PackedInt32Array(159336045) index="18" unique_id=1911072250 instance=ExtResource("2_irbrv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.910717, 3.9757662, -1)
+
+[node name="Floor15" parent="deco" parent_id_path=PackedInt32Array(159336045) index="19" unique_id=1425947024 instance=ExtResource("2_irbrv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.910717, 3.9757662, -5)
+
+[node name="Floor16" parent="deco" parent_id_path=PackedInt32Array(159336045) index="20" unique_id=1310274771 instance=ExtResource("2_irbrv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.910717, 3.9757662, -9)
+
+[node name="Floor17" parent="deco" parent_id_path=PackedInt32Array(159336045) index="21" unique_id=1174275595 instance=ExtResource("2_irbrv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.089283, 3.9757662, 7)
+
+[node name="Floor18" parent="deco" parent_id_path=PackedInt32Array(159336045) index="22" unique_id=1905658750 instance=ExtResource("2_irbrv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.089283, 3.9757662, 3)
+
+[node name="Floor19" parent="deco" parent_id_path=PackedInt32Array(159336045) index="23" unique_id=769763907 instance=ExtResource("2_irbrv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.089283, 3.9757662, -1)
+
+[node name="Floor20" parent="deco" parent_id_path=PackedInt32Array(159336045) index="24" unique_id=754820229 instance=ExtResource("2_irbrv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.089283, 3.9757662, -5)
+
+[node name="Floor21" parent="deco" parent_id_path=PackedInt32Array(159336045) index="25" unique_id=1805002488 instance=ExtResource("2_irbrv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.089283, 3.9757662, -9)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="deco" parent_id_path=PackedInt32Array(159336045) index="34" unique_id=1982141]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6303043, 0)
+light_energy = 1.269
+shadow_enabled = true
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="deco" parent_id_path=PackedInt32Array(159336045) index="35" unique_id=503850568]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6303043, 3.0797486)
+light_energy = 1.269
+shadow_enabled = true
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="deco" parent_id_path=PackedInt32Array(159336045) index="36" unique_id=2002660362]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6303043, 7.0326986)
+light_energy = 1.269
+shadow_enabled = true
+
+[node name="OmniLight3D4" type="OmniLight3D" parent="deco" parent_id_path=PackedInt32Array(159336045) index="37" unique_id=708836194]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6303043, -3.534394)
+light_energy = 1.269
+shadow_enabled = true
+
+[node name="OmniLight3D5" type="OmniLight3D" parent="deco" parent_id_path=PackedInt32Array(159336045) index="38" unique_id=354788442]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6303043, -6.632005)
+light_energy = 1.269
+shadow_enabled = true
+
+[node name="Tree_2_D_Color14" parent="deco2" parent_id_path=PackedInt32Array(676518032) index="10" unique_id=883839675]
+transform = Transform3D(1.7290072, 0, -0.46328613, 0, 1.79, 0, 0.46328613, 0, 1.7290072, -5.79976, 0, -13.717906)
+
+[node name="Tree_2_B_Color14" parent="deco2" parent_id_path=PackedInt32Array(676518032) index="11" unique_id=1399028228]
+transform = Transform3D(1.5501852, 0, 0.89499974, 0, 1.7900001, 0, -0.89499974, 0, 1.5501852, -8.546725, 0, -6.7813597)
+
+[node name="text_board" parent="." index="4" unique_id=1173148605]
+transform = Transform3D(0.96640885, 0, -0.25700992, 0, 0.825, 0, 0.25700992, 0, 0.96640885, -0.1526568, -0.012754202, 0.33120298)
+
+[node name="front_text" parent="text_board" index="1" unique_id=1764758555]
+text = "You've Unlocked A New Skill. The Bouncy Ball.
+-----
+This Ability Isn't A New Type OF Ball, It's A Skill That You Can Attach To A Ball"
+
+[node name="back_text" parent="text_board" index="2" unique_id=1174956832]
+text = "Press [F] To Toggle Bouncy Balls.
+-----
+Then Shoot At The Walls To Press All Of The Buttons"
+
+[node name="Label3D" parent="text_board" index="4" unique_id=1185292126]
+transform = Transform3D(0.305, 0, -7.450581e-09, 0, 0.30499995, 0, 7.450581e-09, 0, 0.305, 1.0279826, 4.454264, -0.025479704)
+
+[node name="buttons" type="Node3D" parent="." index="5" unique_id=2065170899]
+
+[node name="button" parent="buttons" index="0" unique_id=1176269185 instance=ExtResource("3_805pq")]
+transform = Transform3D(4.371139e-08, -1, -8.742278e-08, -1, -4.371139e-08, 0, -3.821371e-15, 8.742278e-08, -1, 2.8929782, 1.7239263, 6.009694)
+covered = true
+
+[node name="button2" parent="buttons" index="1" unique_id=724833226 instance=ExtResource("3_805pq")]
+transform = Transform3D(4.371139e-08, -1, -8.742278e-08, -1, -4.371139e-08, 0, -3.821371e-15, 8.742278e-08, -1, 2.8929782, 1.7636752, 7.0834713)
+color = "red"
+
+[node name="button3" parent="buttons" index="2" unique_id=851613165 instance=ExtResource("3_805pq")]
+transform = Transform3D(4.371139e-08, -1, -8.742278e-08, -1, -4.371139e-08, 0, -3.821371e-15, 8.742278e-08, -1, 2.8929782, 2.6534305, 5.9872966)
+color = "green"
+covered = true
+
+[node name="button4" parent="buttons" index="3" unique_id=1296138566 instance=ExtResource("3_805pq")]
+transform = Transform3D(4.371139e-08, -1, -8.742278e-08, -1, -4.371139e-08, 0, -3.821371e-15, 8.742278e-08, -1, 2.8929782, 3.239956, 7.2615395)
+covered = true
+
+[node name="button5" parent="buttons" index="4" unique_id=844181879 instance=ExtResource("3_805pq")]
+transform = Transform3D(4.371139e-08, -1, -8.742278e-08, -1, -4.371139e-08, 0, -3.821371e-15, 8.742278e-08, -1, 2.8929782, 2.3666878, 7.8342557)
+color = "green"
+
+[node name="button6" parent="buttons" index="5" unique_id=1211345155 instance=ExtResource("3_805pq")]
+transform = Transform3D(4.371139e-08, -1, -8.742278e-08, 0.0830373, -8.349119e-08, 0.99654645, -0.99654645, -5.0819782e-08, 0.0830373, 2.8929782, 3.2241902, 2.3318172)
+covered = true
+
+[node name="button7" parent="buttons" index="6" unique_id=1364866523 instance=ExtResource("3_805pq")]
+transform = Transform3D(4.371139e-08, -1, -8.742278e-08, 0.0830373, -8.349119e-08, 0.99654645, -0.99654645, -5.0819782e-08, 0.0830373, 2.8929782, 2.1508207, 2.2822652)
+color = "red"
+
+[node name="button8" parent="buttons" index="7" unique_id=487357849 instance=ExtResource("3_805pq")]
+transform = Transform3D(4.371139e-08, -1, -8.742278e-08, 0.0830373, -8.349119e-08, 0.99654645, -0.99654645, -5.0819782e-08, 0.0830373, 2.8929782, 3.1693268, 3.2599711)
+color = "green"
+covered = true
+
+[node name="button9" parent="buttons" index="8" unique_id=1182507164 instance=ExtResource("3_805pq")]
+transform = Transform3D(4.371139e-08, -1, -8.742278e-08, 0.0830373, -8.349119e-08, 0.99654645, -0.99654645, -5.0819782e-08, 0.0830373, 2.8929782, 1.8507812, 3.7386613)
+covered = true
+
+[node name="button10" parent="buttons" index="9" unique_id=1566233464 instance=ExtResource("3_805pq")]
+transform = Transform3D(4.371139e-08, -1, -8.742278e-08, 0.0830373, -8.349119e-08, 0.99654645, -0.99654645, -5.0819782e-08, 0.0830373, 2.8929782, 1.3525567, 2.8208523)
+color = "green"
+
+[node name="button11" parent="buttons" index="10" unique_id=1040875820 instance=ExtResource("3_805pq")]
+transform = Transform3D(4.371139e-08, -1, -8.742278e-08, -0.69022954, 3.3087403e-08, -0.7235905, 0.7235905, 9.197093e-08, -0.69022954, 2.8929782, 1.3203566, -1.0378543)
+covered = true
+
+[node name="button12" parent="buttons" index="11" unique_id=1485281876 instance=ExtResource("3_805pq")]
+transform = Transform3D(4.371139e-08, -1, -8.742278e-08, -0.69022954, 3.3087403e-08, -0.7235905, 0.7235905, 9.197093e-08, -0.69022954, 2.8929782, 2.1247673, -0.32546347)
+color = "red"
+
+[node name="button13" parent="buttons" index="12" unique_id=925291427 instance=ExtResource("3_805pq")]
+transform = Transform3D(4.371139e-08, -1, -8.742278e-08, -0.69022954, 3.3087403e-08, -0.7235905, 0.7235905, 9.197093e-08, -0.69022954, 2.8929782, 1.9457214, -1.7258942)
+color = "green"
+covered = true
+
+[node name="button14" parent="buttons" index="13" unique_id=1338440654 instance=ExtResource("3_805pq")]
+transform = Transform3D(4.371139e-08, -1, -8.742278e-08, -0.69022954, 3.3087403e-08, -0.7235905, 0.7235905, 9.197093e-08, -0.69022954, 2.8929782, 3.2725885, -1.2707784)
+covered = true
+
+[node name="button15" parent="buttons" index="14" unique_id=1237341317 instance=ExtResource("3_805pq")]
+transform = Transform3D(4.371139e-08, -1, -8.742278e-08, -0.69022954, 3.3087403e-08, -0.7235905, 0.7235905, 9.197093e-08, -0.69022954, 2.8929782, 3.084245, -0.24358433)
+color = "green"
+
+[node name="button16" parent="buttons" index="15" unique_id=358075637 instance=ExtResource("3_805pq")]
+transform = Transform3D(4.3711385e-08, -1, -8.742277e-08, 0.48091835, 9.767088e-08, -0.87676543, 0.87676543, -3.7185846e-09, 0.48091835, 2.8929782, 1.9265825, -4.11946)
+covered = true
+
+[node name="button17" parent="buttons" index="16" unique_id=1856475689 instance=ExtResource("3_805pq")]
+transform = Transform3D(4.3711385e-08, -1, -8.742277e-08, 0.48091835, 9.767088e-08, -0.87676543, 0.87676543, -3.7185846e-09, 0.48091835, 2.8929782, 2.8489172, -4.670709)
+color = "red"
+
+[node name="button18" parent="buttons" index="17" unique_id=2116780719 instance=ExtResource("3_805pq")]
+transform = Transform3D(4.3711385e-08, -1, -8.742277e-08, 0.48091835, 9.767088e-08, -0.87676543, 0.87676543, -3.7185846e-09, 0.48091835, 2.8929782, 1.4599292, -4.923646)
+color = "green"
+covered = true
+
+[node name="button19" parent="buttons" index="18" unique_id=1785851471 instance=ExtResource("3_805pq")]
+transform = Transform3D(4.3711385e-08, -1, -8.742277e-08, 0.48091835, 9.767088e-08, -0.87676543, 0.87676543, -3.7185846e-09, 0.48091835, 2.8929782, 2.2950706, -6.0506973)
+covered = true
+
+[node name="button20" parent="buttons" index="19" unique_id=375318631 instance=ExtResource("3_805pq")]
+transform = Transform3D(4.3711385e-08, -1, -8.742277e-08, 0.48091835, 9.767088e-08, -0.87676543, 0.87676543, -3.7185846e-09, 0.48091835, 2.8929782, 3.217179, -5.560476)
+color = "green"
+
+[node name="button21" parent="buttons" index="20" unique_id=1819164793 instance=ExtResource("3_805pq")]
+transform = Transform3D(-2.713564e-07, 1, -4.204322e-08, 0.8248651, 2.0006419e-07, -0.5653298, -0.5653298, -1.8808588e-07, -0.8248651, -2.8921995, 2.3988628, -6.099639)
+covered = true
+
+[node name="button22" parent="buttons" index="21" unique_id=2045027129 instance=ExtResource("3_805pq")]
+transform = Transform3D(-2.713564e-07, 1, -4.204322e-08, 0.8248651, 2.0006419e-07, -0.5653298, -0.5653298, -1.8808588e-07, -0.8248651, -2.8943882, 2.973116, -5.191451)
+color = "red"
+
+[node name="button23" parent="buttons" index="22" unique_id=943549955 instance=ExtResource("3_805pq")]
+transform = Transform3D(-2.713564e-07, 1, -4.204322e-08, 0.8248651, 2.0006419e-07, -0.5653298, -0.5653298, -1.8808588e-07, -0.8248651, -2.895393, 1.6194882, -5.5926437)
+color = "green"
+covered = true
+
+[node name="button24" parent="buttons" index="23" unique_id=2060969847 instance=ExtResource("3_805pq")]
+transform = Transform3D(-2.713564e-07, 1, -4.204322e-08, 0.8248651, 2.0006419e-07, -0.5653298, -0.5653298, -1.8808588e-07, -0.8248651, -2.899868, 1.8560556, -4.2099934)
+covered = true
+
+[node name="button25" parent="buttons" index="24" unique_id=865762135 instance=ExtResource("3_805pq")]
+transform = Transform3D(-2.713564e-07, 1, -4.204322e-08, 0.8248651, 2.0006419e-07, -0.5653298, -0.5653298, -1.8808588e-07, -0.8248651, -2.8979216, 2.9001558, -4.231261)
+color = "green"
+
+[node name="button26" parent="buttons" index="25" unique_id=783662306 instance=ExtResource("3_805pq")]
+transform = Transform3D(-2.713564e-07, 1, -4.2043226e-08, 0.076617986, -2.1128841e-08, -0.99706066, -0.99706066, -2.7378013e-07, -0.076617986, -2.8921995, 1.5743413, -1.5268655)
+covered = true
+
+[node name="button27" parent="buttons" index="26" unique_id=1592872131 instance=ExtResource("3_805pq")]
+transform = Transform3D(-2.713564e-07, 1, -4.2043226e-08, 0.076617986, -2.1128841e-08, -0.99706066, -0.99706066, -2.7378013e-07, -0.076617986, -2.8943882, 2.6419146, -1.4049674)
+color = "red"
+
+[node name="button28" parent="buttons" index="27" unique_id=799868803 instance=ExtResource("3_805pq")]
+transform = Transform3D(-2.713564e-07, 1, -4.2043226e-08, 0.076617986, -2.1128841e-08, -0.99706066, -0.99706066, -2.7378013e-07, -0.076617986, -2.895393, 1.4807899, -0.60181564)
+color = "green"
+covered = true
+
+[node name="button29" parent="buttons" index="28" unique_id=1686574019 instance=ExtResource("3_805pq")]
+transform = Transform3D(-2.713564e-07, 1, -4.2043226e-08, 0.076617986, -2.1128841e-08, -0.99706066, -0.99706066, -2.7378013e-07, -0.076617986, -2.899868, 2.706345, 0.080607176)
+covered = true
+
+[node name="button30" parent="buttons" index="29" unique_id=360351098 instance=ExtResource("3_805pq")]
+transform = Transform3D(-2.713564e-07, 1, -4.2043226e-08, 0.076617986, -2.1128841e-08, -0.99706066, -0.99706066, -2.7378013e-07, -0.076617986, -2.8979216, 3.3442874, -0.7462102)
+color = "green"
+
+[node name="button31" parent="buttons" index="30" unique_id=1186347538 instance=ExtResource("3_805pq")]
+transform = Transform3D(-2.713564e-07, 1, -4.2043226e-08, 0.076617986, -2.1128841e-08, -0.99706066, -0.99706066, -2.7378013e-07, -0.076617986, -2.8921995, 1.5743413, 2.4059544)
+covered = true
+
+[node name="button32" parent="buttons" index="31" unique_id=6587421 instance=ExtResource("3_805pq")]
+transform = Transform3D(-2.713564e-07, 1, -4.2043226e-08, 0.076617986, -2.1128841e-08, -0.99706066, -0.99706066, -2.7378013e-07, -0.076617986, -2.8943882, 2.6419146, 2.1137013)
+color = "red"
+
+[node name="button33" parent="buttons" index="32" unique_id=1866287292 instance=ExtResource("3_805pq")]
+transform = Transform3D(-2.713564e-07, 1, -4.2043226e-08, 0.076617986, -2.1128841e-08, -0.99706066, -0.99706066, -2.7378013e-07, -0.076617986, -2.895393, 1.4807899, 3.3310041)
+color = "green"
+covered = true
+
+[node name="button34" parent="buttons" index="33" unique_id=2133304178 instance=ExtResource("3_805pq")]
+transform = Transform3D(-2.713564e-07, 1, -4.2043226e-08, 0.076617986, -2.1128841e-08, -0.99706066, -0.99706066, -2.7378013e-07, -0.076617986, -2.899868, 2.4095979, 4.013427)
+covered = true
+
+[node name="button35" parent="buttons" index="34" unique_id=1603120938 instance=ExtResource("3_805pq")]
+transform = Transform3D(-2.713564e-07, 1, -4.2043226e-08, 0.076617986, -2.1128841e-08, -0.99706066, -0.99706066, -2.7378013e-07, -0.076617986, -2.8979216, 3.0057476, 3.1866097)
+color = "green"
+
+[node name="button36" parent="buttons" index="35" unique_id=594721189 instance=ExtResource("3_805pq")]
+transform = Transform3D(-2.7135638e-07, 1, -4.204323e-08, -0.9773441, -2.7410738e-07, -0.2116572, -0.2116572, -1.6343847e-08, 0.9773441, -2.8921995, 1.5633729, 7.1509695)
+covered = true
+
+[node name="button37" parent="buttons" index="36" unique_id=1674583197 instance=ExtResource("3_805pq")]
+transform = Transform3D(-2.7135638e-07, 1, -4.204323e-08, -0.9773441, -2.7410738e-07, -0.2116572, -0.2116572, -1.6343847e-08, 0.9773441, -2.8943882, 1.8294895, 6.1099343)
+color = "red"
+
+[node name="button38" parent="buttons" index="37" unique_id=652786485 instance=ExtResource("3_805pq")]
+transform = Transform3D(-2.7135638e-07, 1, -4.204323e-08, -0.9773441, -2.7410738e-07, -0.2116572, -0.2116572, -1.6343847e-08, 0.9773441, -2.895393, 2.467071, 7.369598)
+color = "green"
+covered = true
+
+[node name="button39" parent="buttons" index="38" unique_id=1066190597 instance=ExtResource("3_805pq")]
+transform = Transform3D(-2.7135638e-07, 1, -4.204323e-08, -0.9773441, -2.7410738e-07, -0.2116572, -0.2116572, -1.6343847e-08, 0.9773441, -2.899868, 3.3100019, 6.248369)
+covered = true
+
+[node name="button40" parent="buttons" index="39" unique_id=679786086 instance=ExtResource("3_805pq")]
+transform = Transform3D(-2.7135638e-07, 1, -4.204323e-08, -0.9773441, -2.7410738e-07, -0.2116572, -0.2116572, -1.6343847e-08, 0.9773441, -2.8979216, 2.5777423, 5.5037937)
+color = "green"
+
+[editable path="deco2/tileLarge_forest_gltf"]

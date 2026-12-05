@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://b8xsb2nitaefm"]
+
+[ext_resource type="PackedScene" uid="uid://c8uu5cnun5867" path="res://scenes/levels/level_big.tscn" id="1_m1v5p"]
+[ext_resource type="PackedScene" uid="uid://bxbm6wl1i2r23" path="res://assets/3d_assets/KayKit_Prototype_Bits_1.1_FREE/KayKit_Prototype_Bits_1.1_FREE/Assets/gltf/Wall.gltf" id="2_pfx17"]
+[ext_resource type="PackedScene" uid="uid://ckma8caaqx5jd" path="res://scenes/button.tscn" id="3_ajlgv"]
+
+[node name="level_11" unique_id=64214337 instance=ExtResource("1_m1v5p")]
+
+[node name="Wall5" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="27" unique_id=613128682]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 8, 0, 18)
+
+[node name="Wall7" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="28" unique_id=1401788798 instance=ExtResource("2_pfx17")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 12, 0, 6)
+
+[node name="Wall22" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="29" unique_id=1887130752 instance=ExtResource("2_pfx17")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 16, 0, 6)
+
+[node name="Wall23" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="30" unique_id=397981463 instance=ExtResource("2_pfx17")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 8, 0, 6)
+
+[node name="Wall6" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="31" unique_id=701804610]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 4, 0, 18)
+
+[node name="Wall24" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="44" unique_id=1193477447 instance=ExtResource("2_pfx17")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, 8)
+
+[node name="Wall25" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="45" unique_id=1344080940 instance=ExtResource("2_pfx17")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.0000005, 0, 12)
+
+[node name="Wall26" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="46" unique_id=2078387025 instance=ExtResource("2_pfx17")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.000001, 0, 16)
+
+[node name="nextLevel2" parent="." index="2" unique_id=852615335]
+transform = Transform3D(1, 0, -1.7484555e-07, 0, 1, 0, 1.7484555e-07, 0, 1, 0.011892319, 0, 19.233522)
+
+[node name="door" parent="." index="3" unique_id=950956099]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -0.17380619, 0.50666106, 17.825745)
+button_num = 2
+
+[node name="text_board" parent="." index="7" unique_id=1173148605]
+transform = Transform3D(-0.7071068, 0, 0.7071067, 0, 0.825, 0, -0.7071067, 0, -0.7071068, 5.721538, -0.012754202, 5.6405396)
+
+[node name="front_text" parent="text_board" index="1" unique_id=766242888]
+text = "This Is A New Type Of Button Called A Timer Button.
+-----
+When Pressed They Give You A Certin Amount Of Time Before They Unpress.
+-----
+Make It Quick!"
+
+[node name="back_text" parent="text_board" index="2" unique_id=1568881935]
+transform = Transform3D(-1, 0, 2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, -1, 1.024848, 2.1005988, -0.26416183)
+text = "Stand Halfway Between The Door And The Buttons.
+-----
+Then Shoot Your Slow Balls At The Buttons.
+-----
+Walk To The Door And You've Beat It."
+
+[node name="button" parent="." index="8" unique_id=1176269185 instance=ExtResource("3_ajlgv")]
+transform = Transform3D(4.371139e-08, -1, -8.742278e-08, -1, -4.371139e-08, 0, -3.821371e-15, 8.742278e-08, -1, 17.658613, 2.1787195, 3.9169128)
+timer_button = true
+timer_wait_time = 2.5
+
+[node name="button2" parent="." index="9" unique_id=1570665797 instance=ExtResource("3_ajlgv")]
+transform = Transform3D(4.371139e-08, -1, -8.742278e-08, -1, -4.371139e-08, 0, -3.821371e-15, 8.742278e-08, -1, 17.658613, 2.1787195, 0.11115861)
+timer_button = true
+timer_wait_time = 2.5
+
+[node name="Label3D" type="Label3D" parent="." index="10" unique_id=465159375]
+transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, 7.9530487, 2.308887, 5.6417675)
+text = "<====="
+font_size = 106
+outline_size = 31
+
+[node name="Label3D2" type="Label3D" parent="." index="11" unique_id=646424372]
+transform = Transform3D(-0.895, 1.3514124e-07, 5.907211e-15, 0, -3.912169e-08, 0.895, 1.3514124e-07, 0.895, 3.912169e-08, 12.414054, 0.018609762, 11.543375)
+text = "HOW ARE YOU READING THIS?!?!?!?!?!?!?!?!?!?"
+font_size = 106
+outline_size = 31
+
+[editable path="deco/tileLarge_forest_gltf"]

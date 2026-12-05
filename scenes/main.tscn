@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://dqqbblk6vnnqr"]
+
+[ext_resource type="PackedScene" uid="uid://cgjj2bmatef67" path="res://scenes/player.tscn" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://hv0h8nxxke6r" path="res://scenes/square_piston.tscn" id="3_sugp2"]
+[ext_resource type="PackedScene" uid="uid://ckma8caaqx5jd" path="res://scenes/button.tscn" id="4_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://cf3ppo13xhv7l" path="res://scenes/door.tscn" id="5_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://d1j5rx1b7awtt" path="res://scenes/next_level.tscn" id="5_tefeu"]
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_6pstb"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_6pstb"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_83log"]
+
+[sub_resource type="Sky" id="Sky_tbgi4"]
+sky_material = SubResource("ProceduralSkyMaterial_83log")
+
+[sub_resource type="Environment" id="Environment_6pstb"]
+background_mode = 2
+sky = SubResource("Sky_tbgi4")
+
+[node name="main" type="Node3D" unique_id=1427677335]
+
+[node name="player" parent="." unique_id=2145407539 instance=ExtResource("1_o5qli")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5121374, 4.708529, -0.79377747)
+
+[node name="world" type="Node3D" parent="." unique_id=740860712]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="world" unique_id=732503638]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="world/StaticBody3D" unique_id=1401241905]
+shape = SubResource("WorldBoundaryShape3D_6pstb")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="world/StaticBody3D" unique_id=247318677]
+transform = Transform3D(9.685, 0, 0, 0, 9.685, 0, 0, 0, 9.685, 0, 0, 0)
+mesh = SubResource("PlaneMesh_6pstb")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="world" unique_id=816136293]
+environment = SubResource("Environment_6pstb")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="world" unique_id=296472229]
+transform = Transform3D(1, 0, 0, 0, 0.49999997, 0.86602545, 0, -0.86602545, 0.49999997, 0, 3, 0)
+
+[node name="square_piston" parent="." unique_id=484084823 instance=ExtResource("3_sugp2")]
+transform = Transform3D(-0.15456733, 0.4438569, 4.1088704e-08, 0.4438569, 0.15456733, 0, -1.3512706e-08, 3.88032e-08, -0.47, -3.7581215, 1.2688835, -5.063462)
+color = "blue"
+
+[node name="square_piston3" parent="." unique_id=1888062145 instance=ExtResource("3_sugp2")]
+transform = Transform3D(0.15456733, -0.4438569, 0, 0.4438569, 0.15456733, 0, 0, 0, 0.47, 4.5014133, 1.2688835, -5.063462)
+color = "blue"
+
+[node name="button" parent="." unique_id=1176269185 instance=ExtResource("4_jyhfs")]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -4.378617, 3.355323, -5.2402573)
+
+[node name="button2" parent="." unique_id=2059359842 instance=ExtResource("4_jyhfs")]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 3.9443774, 3.355323, -5.2402573)
+covered = true
+
+[node name="door" parent="." unique_id=950956099 instance=ExtResource("5_tbgi4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.07647276, 0.4280001, -8.632046)
+button_num = 2
+
+[node name="nextLevel" parent="." unique_id=1325850359 instance=ExtResource("5_tefeu")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0.005399704, -9.536743e-07, -11.428825)
+type = "exit"

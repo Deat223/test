@@ -1,0 +1,145 @@
+[gd_scene format=3 uid="uid://hv0h8nxxke6r"]
+
+[ext_resource type="Script" uid="uid://cwjcquxuwjpmx" path="res://scripts/piston.gd" id="1_uy7s1"]
+[ext_resource type="PackedScene" uid="uid://bsk5qto1ysfwk" path="res://assets/3d_assets/launcher.glb" id="2_uy7s1"]
+[ext_resource type="AudioStream" uid="uid://vind4xniod88" path="res://assets/sound/stu9-shrt-bass-357133.mp3" id="3_qqbso"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_qqbso"]
+height = 0.1954956
+radius = 0.90625
+
+[sub_resource type="Animation" id="Animation_qqbso"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("body:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 1.2588655, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("pusher:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 1.9531337, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("shaft:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 1.3508127, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../collision/CollisionShape3D:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.008812904, 0.84800386, -0.005970001)]
+}
+
+[sub_resource type="Animation" id="Animation_uy7s1"]
+resource_name = "activate"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("body:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.033333335, 0.1, 0.40833333),
+"transitions": PackedFloat32Array(0.23325826, 3.9999993, 9.18958),
+"update": 0,
+"values": [Vector3(0, 1.2588655, 0), Vector3(0, 1.2588655, 0), Vector3(0, 1.2588655, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("pusher:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.008333333, 0.1, 0.40833333),
+"transitions": PackedFloat32Array(0.23325826, 3.9999993, 9.18958),
+"update": 0,
+"values": [Vector3(0, 1.9531337, 0), Vector3(0, 3.0295315, 0), Vector3(0, 1.9531337, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("shaft:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.018333334, 0.1, 0.40833333),
+"transitions": PackedFloat32Array(0.23325826, 3.9999993, 9.18958),
+"update": 0,
+"values": [Vector3(0, 1.3508127, 0), Vector3(0, 2.3401895, 0), Vector3(0, 1.3508127, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../collision/CollisionShape3D:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.018333334, 0.1, 0.40833333),
+"transitions": PackedFloat32Array(0.23325826, 3.9999993, 9.18958),
+"update": 0,
+"values": [Vector3(0.008812904, 0.84800386, -0.005970001), Vector3(0.008812904, 1.8739948, -0.005970001), Vector3(0.008812904, 0.84800386, -0.005970001)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qqbso"]
+_data = {
+&"RESET": SubResource("Animation_qqbso"),
+&"activate": SubResource("Animation_uy7s1")
+}
+
+[node name="square_piston" type="Node3D" unique_id=484084823]
+script = ExtResource("1_uy7s1")
+
+[node name="collision" type="Area3D" parent="." unique_id=1302704697]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="collision" unique_id=2139205395]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.008812904, 0.84800386, -0.005970001)
+shape = SubResource("CylinderShape3D_qqbso")
+
+[node name="launcher" parent="." unique_id=1409582763 instance=ExtResource("2_uy7s1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.259, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="launcher" unique_id=2015985588]
+libraries/ = SubResource("AnimationLibrary_qqbso")
+
+[node name="color_timer" type="Timer" parent="." unique_id=1552144212]
+wait_time = 0.5
+one_shot = true
+autostart = true
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=848432088]
+stream = ExtResource("3_qqbso")
+
+[connection signal="body_entered" from="collision" to="." method="_on_collision_body_entered"]
+[connection signal="timeout" from="color_timer" to="." method="_on_color_timer_timeout"]
+
+[editable path="launcher"]

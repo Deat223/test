@@ -1,0 +1,822 @@
+[gd_scene format=3 uid="uid://0nbqqwkv2337"]
+
+[ext_resource type="Script" uid="uid://3py2iweml1ew" path="res://scripts/main_menu.gd" id="1_721jg"]
+[ext_resource type="AudioStream" uid="uid://crkn0n0no8sur" path="res://assets/sound/wind.mp3" id="1_leamy"]
+[ext_resource type="PackedScene" uid="uid://u56r8sby651x" path="res://assets/3d_assets/KayKit Mini-Game Variety Pack 1.2/Models/gltf/tileLarge_forest.gltf.glb" id="2_721jg"]
+[ext_resource type="PackedScene" uid="uid://dupu5e0oiykka" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_4_A_Color1.gltf" id="4_fwnpy"]
+[ext_resource type="PackedScene" uid="uid://6tk0q00fwqiw" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_4_E_Color1.gltf" id="4_yfnw3"]
+[ext_resource type="PackedScene" uid="uid://dn5kwhcla45fj" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_4_D_Color1.gltf" id="5_8c6tb"]
+[ext_resource type="PackedScene" uid="uid://b4wou2jf8j5mc" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_4_B_Color1.gltf" id="5_k0nyb"]
+[ext_resource type="PackedScene" uid="uid://cy66vy26dkeid" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_4_B_Color1.gltf" id="6_nahvl"]
+[ext_resource type="PackedScene" uid="uid://w06tal0es516" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_2_E_Color1.gltf" id="6_wgqco"]
+[ext_resource type="PackedScene" uid="uid://ca1eh7gjk2k1v" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_2_D_Color1.gltf" id="7_7gp8n"]
+[ext_resource type="PackedScene" uid="uid://cqceriv3wb5eu" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_3_A_Color1.gltf" id="7_h5l56"]
+[ext_resource type="PackedScene" uid="uid://bis5vkfgvjmlp" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_2_C_Color1.gltf" id="8_gdcvq"]
+[ext_resource type="PackedScene" uid="uid://dqk2k5qm1vcdv" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_3_C_Color1.gltf" id="8_hjn1q"]
+[ext_resource type="PackedScene" uid="uid://bkpi51iybfj4d" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_2_F_Color1.gltf" id="9_ri57h"]
+[ext_resource type="PackedScene" uid="uid://c7qyms84rv46l" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_2_B_Color1.gltf" id="9_y2ttv"]
+[ext_resource type="PackedScene" uid="uid://c3okh0ym0ab0j" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_2_E_Color1.gltf" id="10_6uhfg"]
+[ext_resource type="PackedScene" uid="uid://jfeniygy5juy" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_1_C_Color1.gltf" id="10_djhkt"]
+[ext_resource type="PackedScene" uid="uid://csts2o82qjrni" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_1_B_Color1.gltf" id="11_p8l7r"]
+[ext_resource type="PackedScene" uid="uid://ga2ko7283ll" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_2_C_Color1.gltf" id="11_rbngk"]
+[ext_resource type="PackedScene" uid="uid://d4lq3qdu5n5wb" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_2_A_Color1.gltf" id="12_2arew"]
+[ext_resource type="PackedScene" uid="uid://16l5r4taytmo" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_1_E_Color1.gltf" id="12_p4c3q"]
+[ext_resource type="PackedScene" uid="uid://cp8ka4c08ig6g" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_4_C_Color1.gltf" id="13_552kt"]
+[ext_resource type="PackedScene" uid="uid://c8lwrln06mtph" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_1_A_Color1.gltf" id="13_w62eu"]
+[ext_resource type="PackedScene" uid="uid://46ccck3r15wc" path="res://assets/3d_assets/button.glb" id="14_k0nyb"]
+[ext_resource type="PackedScene" uid="uid://b2cwxaq578kxw" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_3_B_Color1.gltf" id="14_wl37w"]
+[ext_resource type="PackedScene" uid="uid://bt0d7l2plc2iv" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_2_D_Color1.gltf" id="15_83fvj"]
+[ext_resource type="PackedScene" uid="uid://dqmlcg67jlg3j" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_2_A_Color1.gltf" id="16_4x7vg"]
+[ext_resource type="PackedScene" uid="uid://b6y7g5onmnxy" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_4_A_Color1.gltf" id="17_1cqks"]
+[ext_resource type="PackedScene" uid="uid://cdn6cs5wb0o8h" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_1_F_Color1.gltf" id="18_7oa3o"]
+[ext_resource type="PackedScene" uid="uid://2tx6ogkrj4s1" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_1_G_Color1.gltf" id="19_r5kmm"]
+[ext_resource type="PackedScene" uid="uid://caxvwbdt3vqnn" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_1_L_Color1.gltf" id="20_dyrhw"]
+[ext_resource type="PackedScene" uid="uid://bgyt2dxsgc8dw" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_1_I_Color1.gltf" id="21_w6rom"]
+[ext_resource type="PackedScene" uid="uid://dsvk54jvc3e4w" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_1_Q_Color1.gltf" id="22_7248k"]
+[ext_resource type="PackedScene" uid="uid://dqkgnoc5vpfdk" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_2_B_Color1.gltf" id="23_qawcm"]
+[ext_resource type="PackedScene" uid="uid://h5xbutfihb5c" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_1_P_Color1.gltf" id="24_a2bth"]
+[ext_resource type="PackedScene" uid="uid://jeetl7pkvqpt" path="res://assets/3d_assets/KayKit_Forest_Nature_Pack_1.0_FREE/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_1_D_Color1.gltf" id="25_71iry"]
+[ext_resource type="FontFile" uid="uid://cd16yi3aeav4w" path="res://assets/2d_assets/Chonky Bunny.ttf" id="37_8c6tb"]
+[ext_resource type="PackedScene" uid="uid://dc4eap14agt4c" path="res://assets/3d_assets/slingshot1.glb" id="38_nahvl"]
+[ext_resource type="PackedScene" uid="uid://xyevyamkowll" path="res://scenes/dave.tscn" id="39_h5l56"]
+[ext_resource type="AudioStream" uid="uid://dlcqaaghsfu7u" path="res://assets/sound/Blip.wav" id="40_hjn1q"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_geflf"]
+sky_top_color = Color(0.34901962, 0.39607844, 0.8156863, 1)
+
+[sub_resource type="Sky" id="Sky_hjn1q"]
+sky_material = SubResource("ProceduralSkyMaterial_geflf")
+
+[sub_resource type="Environment" id="Environment_fkd6t"]
+background_mode = 2
+sky = SubResource("Sky_hjn1q")
+fog_enabled = true
+fog_light_color = Color(0.36007333, 0.5600706, 0.853953, 1)
+fog_density = 0.0013
+fog_height_density = 11.455
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iav0o"]
+albedo_color = Color(0, 0.3882353, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h5l56"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_552kt"]
+bg_color = Color(0.30323282, 0.30323282, 0.30323282, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p4c3q"]
+bg_color = Color(0.5686275, 0.5686275, 0.5686275, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dnkej"]
+bg_color = Color(0.5686275, 0.5686275, 0.5686275, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rbngk"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wl37w"]
+bg_color = Color(0.3019608, 0.3019608, 0.3019608, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8c6tb"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nahvl"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_83fvj"]
+bg_color = Color(0.3019608, 0.3019608, 0.3019608, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hjn1q"]
+bg_color = Color(0.5686275, 0.5686275, 0.5686275, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ri57h"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6uhfg"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="LabelSettings" id="LabelSettings_d0i8g"]
+font = ExtResource("37_8c6tb")
+font_size = 28
+outline_size = 8
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_l3teo"]
+font = ExtResource("37_8c6tb")
+font_size = 72
+outline_size = 16
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_6pstb"]
+font = ExtResource("37_8c6tb")
+font_size = 48
+outline_size = 8
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_h5l56"]
+font = ExtResource("37_8c6tb")
+font_size = 28
+outline_size = 8
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_83log"]
+font = ExtResource("37_8c6tb")
+font_size = 48
+outline_size = 8
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_jn0of"]
+font = ExtResource("37_8c6tb")
+font_size = 48
+outline_size = 8
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_dxo2u"]
+font = ExtResource("37_8c6tb")
+font_size = 28
+outline_size = 8
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_o4dww"]
+font = ExtResource("37_8c6tb")
+font_size = 48
+outline_size = 8
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_lr7k0"]
+font = ExtResource("37_8c6tb")
+font_size = 28
+outline_size = 8
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="Animation" id="Animation_hjn1q"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/credits2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(576, 676)]
+}
+
+[sub_resource type="Animation" id="Animation_ri57h"]
+resource_name = "credits scroll"
+length = 30.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/credits2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 30),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(576, 676), Vector2(576, -1800)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6uhfg"]
+_data = {
+&"RESET": SubResource("Animation_hjn1q"),
+&"credits scroll": SubResource("Animation_ri57h")
+}
+
+[node name="main_menu" type="Node3D" unique_id=1559228220]
+script = ExtResource("1_721jg")
+
+[node name="world" type="Node3D" parent="." unique_id=15206729]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="world" unique_id=628040913]
+environment = SubResource("Environment_fkd6t")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="world" unique_id=229320310]
+transform = Transform3D(0.9776038, 0.20262331, 0.056873422, -0.0789474, 0.10257617, 0.99158734, 0.19508483, -0.9738696, 0.11627543, 0, 2.4013386, 0)
+shadow_enabled = true
+
+[node name="sounds" type="Node3D" parent="world" unique_id=1172235829]
+
+[node name="wind" type="AudioStreamPlayer3D" parent="world/sounds" unique_id=690034709]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.6866617, 0)
+stream = ExtResource("1_leamy")
+volume_db = -19.2
+
+[node name="wind_timer" type="Timer" parent="world/sounds" unique_id=713074546]
+one_shot = true
+autostart = true
+
+[node name="camera" type="Node3D" parent="world" unique_id=938235280]
+
+[node name="Camera3D" type="Camera3D" parent="world/camera" unique_id=1517882435]
+transform = Transform3D(1, 0, 0, 0, 0.8559998, 0.5169761, 0, -0.5169761, 0.8559998, 0, 2.9284816, 3)
+
+[node name="tileLarge_forest_gltf" parent="." unique_id=902199562 instance=ExtResource("2_721jg")]
+
+[node name="tileLarge_forest" parent="tileLarge_forest_gltf" index="0" unique_id=526699762]
+material_override = SubResource("StandardMaterial3D_iav0o")
+
+[node name="button" parent="." unique_id=954683673 instance=ExtResource("14_k0nyb")]
+transform = Transform3D(0.43, 0, 0, 0, 0.43, 0, 0, 0, 0.43, -0.022678614, 1.3133307, -0.07006954)
+
+[node name="Cylinder_003" parent="button" index="3" unique_id=1316811309]
+visible = false
+
+[node name="bushes" type="Node3D" parent="." unique_id=627198931]
+
+[node name="Bush_4_E_Color12" parent="bushes" unique_id=636768499 instance=ExtResource("4_yfnw3")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -2.4732575, 1.0064193, -2.1401331)
+
+[node name="Bush_4_D_Color12" parent="bushes" unique_id=999388526 instance=ExtResource("5_8c6tb")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -2.3725615, 1.0031614, -1.4106065)
+
+[node name="Bush_4_B_Color12" parent="bushes" unique_id=1592011287 instance=ExtResource("6_nahvl")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -1.5800052, 1.0031617, 0.8287871)
+
+[node name="Bush_3_A_Color12" parent="bushes" unique_id=984943439 instance=ExtResource("7_h5l56")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -0.65364885, 1.0254024, -1.7109413)
+
+[node name="Bush_3_C_Color12" parent="bushes" unique_id=421798133 instance=ExtResource("8_hjn1q")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -2.4661243, 1.0268096, -0.10477394)
+
+[node name="Bush_2_F_Color12" parent="bushes" unique_id=241052732 instance=ExtResource("9_ri57h")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -1.6065902, 1, -1.5926876)
+
+[node name="Bush_3_A_Color13" parent="bushes" unique_id=605087141 instance=ExtResource("7_h5l56")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -0.0071270466, 1.0254024, -1.9542649)
+
+[node name="Bush_2_F_Color13" parent="bushes" unique_id=386123549 instance=ExtResource("9_ri57h")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -2.310351, 1, 1.1072094)
+
+[node name="Bush_2_E_Color12" parent="bushes" unique_id=1353544960 instance=ExtResource("10_6uhfg")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -2.140756, 1.0000001, 1.8102857)
+
+[node name="Bush_2_C_Color12" parent="bushes" unique_id=968738736 instance=ExtResource("11_rbngk")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -1.4803684, 0.9999996, 1.7615999)
+
+[node name="Bush_1_E_Color12" parent="bushes" unique_id=244028569 instance=ExtResource("12_p4c3q")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -1.0332682, 1.012356, 2.38009)
+
+[node name="Bush_4_C_Color12" parent="bushes" unique_id=1164285079 instance=ExtResource("13_552kt")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0.07921386, 1.0064191, 2.3445253)
+
+[node name="Bush_3_A_Color14" parent="bushes" unique_id=655121213 instance=ExtResource("7_h5l56")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -0.5889275, 1.0254022, 1.3707385)
+
+[node name="Bush_2_E_Color13" parent="bushes" unique_id=2046995052 instance=ExtResource("10_6uhfg")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 1.7891068, 1.0000001, 2.5928369)
+
+[node name="Bush_2_F_Color14" parent="bushes" unique_id=219533380 instance=ExtResource("9_ri57h")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 1.4695365, 1.0000005, 1.2183796)
+
+[node name="Bush_3_B_Color12" parent="bushes" unique_id=1540739169 instance=ExtResource("14_wl37w")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 2.5271006, 1.0261148, 1.5890294)
+
+[node name="Bush_3_C_Color13" parent="bushes" unique_id=276875621 instance=ExtResource("8_hjn1q")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 2.1842186, 1.0268103, 0.19356912)
+
+[node name="Bush_4_B_Color13" parent="bushes" unique_id=1267039833 instance=ExtResource("6_nahvl")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0.62612367, 1.0031619, 1.2808051)
+
+[node name="Bush_4_C_Color13" parent="bushes" unique_id=219361808 instance=ExtResource("13_552kt")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 2.1891367, 1.0064191, -1.5206705)
+
+[node name="Bush_2_D_Color12" parent="bushes" unique_id=1641044131 instance=ExtResource("15_83fvj")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 1.6636031, 0.99999964, -2.1747565)
+
+[node name="Bush_2_C_Color13" parent="bushes" unique_id=311634047 instance=ExtResource("11_rbngk")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0.6375308, 1.0000001, -2.0128765)
+
+[node name="Bush_2_A_Color12" parent="bushes" unique_id=14927217 instance=ExtResource("16_4x7vg")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -0.43775392, 0.9999995, -2.4896502)
+
+[node name="Bush_3_B_Color13" parent="bushes" unique_id=1083882172 instance=ExtResource("14_wl37w")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -0.30456996, 1.0261148, -1.6559242)
+
+[node name="Bush_2_F_Color15" parent="bushes" unique_id=1998450298 instance=ExtResource("9_ri57h")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 1.0171714, 1, -0.8394654)
+
+[node name="Bush_3_B_Color14" parent="bushes" unique_id=180182616 instance=ExtResource("14_wl37w")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 1.1717696, 1.0261148, 0.73261994)
+
+[node name="Bush_2_C_Color14" parent="bushes" unique_id=2047865032 instance=ExtResource("11_rbngk")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -0.12058759, 1.0000006, 2.0295565)
+
+[node name="Bush_4_A_Color12" parent="bushes" unique_id=130565561 instance=ExtResource("17_1cqks")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -2.0037947, 1.0002187, -1.2542591)
+
+[node name="Bush_2_D_Color13" parent="bushes" unique_id=1719462284 instance=ExtResource("15_83fvj")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -0.989682, 0.99999964, -2.5179682)
+
+[node name="rocks" type="Node3D" parent="." unique_id=954550834]
+
+[node name="Rock_1_F_Color12" parent="rocks" unique_id=146151726 instance=ExtResource("18_7oa3o")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -2.0225198, 0.87499636, -2.493004)
+
+[node name="Rock_1_G_Color12" parent="rocks" unique_id=1212434047 instance=ExtResource("19_r5kmm")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -1.9780566, 0.9999995, -1.6752642)
+
+[node name="Rock_1_L_Color12" parent="rocks" unique_id=1733887189 instance=ExtResource("20_dyrhw")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -2.0376897, 0.76298094, 0.6088203)
+
+[node name="Rock_1_I_Color12" parent="rocks" unique_id=871658185 instance=ExtResource("21_w6rom")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 1.1718955, 1, -1.0993564)
+
+[node name="Rock_1_Q_Color12" parent="rocks" unique_id=802296863 instance=ExtResource("22_7248k")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0.57259274, 0.56492174, -2.490302)
+
+[node name="Rock_2_B_Color12" parent="rocks" unique_id=183668732 instance=ExtResource("23_qawcm")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 2.0925305, 1, -0.6081379)
+
+[node name="Rock_1_P_Color12" parent="rocks" unique_id=1383092004 instance=ExtResource("24_a2bth")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 2.7267613, 1.000001, 2.2984076)
+
+[node name="Rock_1_L_Color13" parent="rocks" unique_id=1714677875 instance=ExtResource("20_dyrhw")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0.84050906, 0.5968037, 2.7803779)
+
+[node name="Rock_1_Q_Color13" parent="rocks" unique_id=1935014850 instance=ExtResource("22_7248k")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -1.6640991, 0.8607491, 2.1033244)
+
+[node name="Rock_2_B_Color13" parent="rocks" unique_id=1798073205 instance=ExtResource("23_qawcm")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -1.1246483, 1, -2.2596228)
+
+[node name="Rock_1_Q_Color14" parent="rocks" unique_id=980122525 instance=ExtResource("22_7248k")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 2.5410817, 1.000005, -2.4816935)
+
+[node name="Rock_1_D_Color12" parent="rocks" unique_id=755616567 instance=ExtResource("25_71iry")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 2.5612693, 1.000001, -0.38129294)
+
+[node name="Rock_1_F_Color13" parent="rocks" unique_id=1081020944 instance=ExtResource("18_7oa3o")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 2.613065, 1.000001, 0.6330459)
+
+[node name="Rock_1_G_Color13" parent="rocks" unique_id=1616709165 instance=ExtResource("19_r5kmm")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 1.7531459, 0.76728296, 0.25352633)
+
+[node name="trees" type="Node3D" parent="." unique_id=454270057]
+
+[node name="Tree_4_A_Color12" parent="trees" unique_id=1646514609 instance=ExtResource("4_fwnpy")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -1.9683845, 0.48193967, 1.0188651)
+
+[node name="Tree_4_B_Color12" parent="trees" unique_id=1410429844 instance=ExtResource("5_k0nyb")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -1.9046209, 0.8638623, -0.037550654)
+
+[node name="Tree_2_E_Color12" parent="trees" unique_id=2109450283 instance=ExtResource("6_wgqco")]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, 1.4033474, 0.9238459, -1.0918982)
+
+[node name="Tree_2_E_Color15" parent="trees" unique_id=851629001 instance=ExtResource("6_wgqco")]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, 2.3640904, 0.9238459, 1.6847265)
+
+[node name="Tree_2_E_Color14" parent="trees" unique_id=601171378 instance=ExtResource("6_wgqco")]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, 1.2366432, 0.9856578, 1.1674775)
+
+[node name="Tree_2_E_Color16" parent="trees" unique_id=1891014880 instance=ExtResource("6_wgqco")]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, -1.075282, 0.9856578, -1.7667975)
+
+[node name="Tree_2_D_Color12" parent="trees" unique_id=308529655 instance=ExtResource("7_7gp8n")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -0.8398347, 0.8807206, 2.1332583)
+
+[node name="Tree_2_C_Color12" parent="trees" unique_id=1915217200 instance=ExtResource("8_gdcvq")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0.35879803, 0.8807204, 2.2031982)
+
+[node name="Tree_2_E_Color13" parent="trees" unique_id=1040541868 instance=ExtResource("6_wgqco")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -0.41893148, 0.5222517, 2.032171)
+
+[node name="Tree_2_E_Color17" parent="trees" unique_id=296406154 instance=ExtResource("6_wgqco")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -2.4752681, 0.5222517, -2.5019896)
+
+[node name="Tree_2_B_Color12" parent="trees" unique_id=779329629 instance=ExtResource("9_y2ttv")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 2.54222, 0.8322407, 0.10790093)
+
+[node name="Tree_1_C_Color12" parent="trees" unique_id=2073915144 instance=ExtResource("10_djhkt")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -1.5912364, 0.8797934, -2.6626573)
+
+[node name="Tree_1_B_Color12" parent="trees" unique_id=1781446383 instance=ExtResource("11_p8l7r")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 1.6256523, 0.8285105, 1.7043198)
+
+[node name="Tree_1_B_Color18" parent="trees" unique_id=1326120510 instance=ExtResource("11_p8l7r")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 2.0522037, 0.8285105, 2.394319)
+
+[node name="Tree_2_A_Color12" parent="trees" unique_id=1927639301 instance=ExtResource("12_2arew")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 2.6235971, 0.86099195, 1.0447279)
+
+[node name="Tree_1_C_Color13" parent="trees" unique_id=702433121 instance=ExtResource("10_djhkt")]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, 2.6235957, 0.87979364, 0.60985386)
+
+[node name="Tree_2_B_Color13" parent="trees" unique_id=1047936227 instance=ExtResource("9_y2ttv")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 2.2218835, 0.83224046, -0.7044468)
+
+[node name="Tree_2_C_Color13" parent="trees" unique_id=1896661181 instance=ExtResource("8_gdcvq")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 1.4083388, 0.8807206, -1.8040913)
+
+[node name="Tree_1_B_Color13" parent="trees" unique_id=920440629 instance=ExtResource("11_p8l7r")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 1.8219266, 0.8285103, -1.4809462)
+
+[node name="Tree_1_C_Color14" parent="trees" unique_id=2114723049 instance=ExtResource("10_djhkt")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -0.30290484, 0.87979364, -2.3958004)
+
+[node name="Tree_1_A_Color12" parent="trees" unique_id=542248332 instance=ExtResource("13_w62eu")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 2.3264933, 0.9377649, -1.9386716)
+
+[node name="Tree_2_B_Color14" parent="trees" unique_id=1606374522 instance=ExtResource("9_y2ttv")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 1.1575711, 0.8322407, -2.4549532)
+
+[node name="Tree_2_C_Color14" parent="trees" unique_id=205398952 instance=ExtResource("8_gdcvq")]
+transform = Transform3D(0.073787525, 0, -0.18589084, 0, 0.2, 0, 0.18589084, 0, 0.073787525, 1.6362481, 0.8807206, 0.02449064)
+
+[node name="Tree_1_B_Color14" parent="trees" unique_id=119304693 instance=ExtResource("11_p8l7r")]
+transform = Transform3D(0.073787525, 0, -0.18589084, 0, 0.2, 0, 0.18589084, 0, 0.073787525, 1.550773, 0.85325956, 0.75877416)
+
+[node name="Tree_1_A_Color14" parent="trees" unique_id=1794488514 instance=ExtResource("13_w62eu")]
+transform = Transform3D(0.073787525, 0, -0.18589084, 0, 0.2, 0, 0.18589084, 0, 0.073787525, 1.9352863, 0.74879193, 0.8899862)
+
+[node name="Tree_2_B_Color16" parent="trees" unique_id=963597357 instance=ExtResource("9_y2ttv")]
+transform = Transform3D(0.073787525, 0, -0.18589084, 0, 0.2, 0, 0.18589084, 0, 0.073787525, 1.9838871, 0.8322407, -0.38694906)
+
+[node name="Tree_2_C_Color15" parent="trees" unique_id=1670748933 instance=ExtResource("8_gdcvq")]
+transform = Transform3D(0.073787525, 0, -0.18589084, 0, 0.2, 0, 0.18589084, 0, 0.073787525, 0.8074744, 0.8807206, 1.8529226)
+
+[node name="Tree_1_B_Color15" parent="trees" unique_id=582955072 instance=ExtResource("11_p8l7r")]
+transform = Transform3D(0.073787525, 0, -0.18589084, 0, 0.2, 0, 0.18589084, 0, 0.073787525, 0.65971386, 0.8285103, 2.3565538)
+
+[node name="Tree_1_A_Color15" parent="trees" unique_id=1877951278 instance=ExtResource("13_w62eu")]
+transform = Transform3D(0.073787525, 0, -0.18589084, 0, 0.2, 0, 0.18589084, 0, 0.073787525, 1.2713022, 0.74879193, 2.6566534)
+
+[node name="Tree_2_B_Color17" parent="trees" unique_id=677210703 instance=ExtResource("9_y2ttv")]
+transform = Transform3D(0.073787525, 0, -0.18589084, 0, 0.2, 0, 0.18589084, 0, 0.073787525, 1.319903, 0.8322407, 1.3797181)
+
+[node name="Tree_2_C_Color16" parent="trees" unique_id=580181559 instance=ExtResource("8_gdcvq")]
+transform = Transform3D(0.073787525, 0, -0.18589084, 0, 0.2, 0, 0.18589084, 0, 0.073787525, -1.9290674, 0.8807206, 0.7735684)
+
+[node name="Tree_1_B_Color16" parent="trees" unique_id=258183030 instance=ExtResource("11_p8l7r")]
+transform = Transform3D(0.073787525, 0, -0.18589084, 0, 0.2, 0, 0.18589084, 0, 0.073787525, -2.076828, 0.8285103, 1.2771996)
+
+[node name="Tree_1_A_Color16" parent="trees" unique_id=1119721592 instance=ExtResource("13_w62eu")]
+transform = Transform3D(0.073787525, 0, -0.18589084, 0, 0.2, 0, 0.18589084, 0, 0.073787525, -1.4652395, 0.74879193, 1.5772992)
+
+[node name="Tree_2_B_Color18" parent="trees" unique_id=1928184187 instance=ExtResource("9_y2ttv")]
+transform = Transform3D(0.073787525, 0, -0.18589084, 0, 0.2, 0, 0.18589084, 0, 0.073787525, -1.4166387, 0.8322407, 0.3003639)
+
+[node name="Tree_2_C_Color19" parent="trees" unique_id=603281904 instance=ExtResource("8_gdcvq")]
+transform = Transform3D(0.073787525, 0, -0.18589084, 0, 0.2, 0, 0.18589084, 0, 0.073787525, 0.06118399, 0.8807206, -1.5929508)
+
+[node name="Tree_2_B_Color21" parent="trees" unique_id=2056171219 instance=ExtResource("9_y2ttv")]
+transform = Transform3D(0.073787525, 0, -0.18589084, 0, 0.2, 0, 0.18589084, 0, 0.073787525, 0.57334197, 0.8322407, -1.8117529)
+
+[node name="Tree_2_C_Color17" parent="trees" unique_id=1881544294 instance=ExtResource("8_gdcvq")]
+transform = Transform3D(0.073787525, 0, -0.18589084, 0, 0.2, 0, 0.18589084, 0, 0.073787525, -2.240318, 0.8807206, -1.2656839)
+
+[node name="Tree_1_B_Color17" parent="trees" unique_id=1055090129 instance=ExtResource("11_p8l7r")]
+transform = Transform3D(0.073787525, 0, -0.18589084, 0, 0.2, 0, 0.18589084, 0, 0.073787525, -2.3880787, 0.8285103, -0.76205266)
+
+[node name="Tree_1_A_Color17" parent="trees" unique_id=1986664760 instance=ExtResource("13_w62eu")]
+transform = Transform3D(0.073787525, 0, -0.18589084, 0, 0.2, 0, 0.18589084, 0, 0.073787525, -1.7764902, 0.74879193, -0.46195304)
+
+[node name="Tree_2_B_Color19" parent="trees" unique_id=1890549224 instance=ExtResource("9_y2ttv")]
+transform = Transform3D(0.073787525, 0, -0.18589084, 0, 0.2, 0, 0.18589084, 0, 0.073787525, -1.7278894, 0.8322407, -1.7388884)
+
+[node name="Tree_2_A_Color13" parent="trees" unique_id=115812510 instance=ExtResource("12_2arew")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -2.6808796, 0.86099243, -1.7480718)
+
+[node name="Tree_1_A_Color13" parent="trees" unique_id=935700053 instance=ExtResource("13_w62eu")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -1.7246037, 0.7487922, -1.025452)
+
+[node name="Tree_2_C_Color18" parent="trees" unique_id=1278124303 instance=ExtResource("8_gdcvq")]
+transform = Transform3D(-0.14750178, 0, -0.13506746, 0, 0.19999999, 0, 0.13506746, 0, -0.14750178, -1.7395371, 0.8807206, 2.4152484)
+
+[node name="Tree_2_B_Color20" parent="trees" unique_id=927595617 instance=ExtResource("9_y2ttv")]
+transform = Transform3D(-0.14750178, 0, -0.13506746, 0, 0.19999999, 0, 0.13506746, 0, -0.14750178, -1.1150423, 0.8322407, 2.725912)
+
+[node name="Tree_1_A_Color18" parent="trees" unique_id=743592606 instance=ExtResource("13_w62eu")]
+transform = Transform3D(0.07112005, 0, -0.18692763, 0, 0.2, 0, 0.18692763, 0, 0.07112005, 0.014603376, 0.7487922, 1.9666158)
+
+[node name="Tree_1_A_Color19" parent="trees" unique_id=1893983598 instance=ExtResource("13_w62eu")]
+transform = Transform3D(0.07112005, 0, -0.18692763, 0, 0.2, 0, 0.18692763, 0, 0.07112005, 1.8560444, 0.8804467, -2.5043302)
+
+[node name="Tree_2_B_Color15" parent="trees" unique_id=217167338 instance=ExtResource("9_y2ttv")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -2.3503346, 0.8322412, 0.31247127)
+
+[node name="Tree_2_D_Color13" parent="trees" unique_id=2112852009 instance=ExtResource("7_7gp8n")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -2.3858395, 0.88072085, 2.090556)
+
+[node name="Tree_4_A_Color13" parent="trees" unique_id=490361405 instance=ExtResource("4_fwnpy")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -2.4516313, 0.82959867, 1.2935206)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=196668801]
+
+[node name="play" type="Button" parent="CanvasLayer" unique_id=432343880]
+offset_left = 24.0
+offset_top = 192.0
+offset_right = 334.0
+offset_bottom = 309.0
+theme_override_constants/outline_size = 32
+theme_override_fonts/font = ExtResource("37_8c6tb")
+theme_override_font_sizes/font_size = 72
+theme_override_styles/normal = SubResource("StyleBoxFlat_h5l56")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_552kt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_p4c3q")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_dnkej")
+theme_override_styles/focus = SubResource("StyleBoxFlat_dnkej")
+text = "Play"
+
+[node name="quit" type="Button" parent="CanvasLayer" unique_id=601221789]
+offset_left = 22.0
+offset_top = 506.0
+offset_right = 332.0
+offset_bottom = 623.0
+theme_override_constants/outline_size = 32
+theme_override_fonts/font = ExtResource("37_8c6tb")
+theme_override_font_sizes/font_size = 72
+theme_override_styles/normal = SubResource("StyleBoxFlat_rbngk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_wl37w")
+theme_override_styles/hover = SubResource("StyleBoxFlat_dnkej")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_dnkej")
+theme_override_styles/focus = SubResource("StyleBoxFlat_8c6tb")
+text = "Quit"
+
+[node name="levels" type="Button" parent="CanvasLayer" unique_id=1701418457]
+offset_left = 22.0
+offset_top = 350.0
+offset_right = 332.0
+offset_bottom = 467.0
+theme_override_constants/outline_size = 32
+theme_override_fonts/font = ExtResource("37_8c6tb")
+theme_override_font_sizes/font_size = 72
+theme_override_styles/normal = SubResource("StyleBoxFlat_rbngk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_wl37w")
+theme_override_styles/hover = SubResource("StyleBoxFlat_dnkej")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_dnkej")
+theme_override_styles/focus = SubResource("StyleBoxFlat_8c6tb")
+text = "Levels"
+
+[node name="credits" type="Button" parent="CanvasLayer" unique_id=1736886382]
+offset_left = 990.0
+offset_top = 575.0
+offset_right = 1140.0
+offset_bottom = 640.0
+theme_override_constants/outline_size = 32
+theme_override_fonts/font = ExtResource("37_8c6tb")
+theme_override_font_sizes/font_size = 46
+theme_override_styles/normal = SubResource("StyleBoxFlat_nahvl")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_83fvj")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hjn1q")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_ri57h")
+theme_override_styles/focus = SubResource("StyleBoxFlat_6uhfg")
+text = "Credits"
+
+[node name="credits2" type="Node2D" parent="CanvasLayer" unique_id=715658861]
+position = Vector2(576, 676)
+
+[node name="Label2" type="Label" parent="CanvasLayer/credits2" unique_id=1829166172]
+offset_left = -61.0
+offset_top = 1314.0
+offset_right = 60.0
+offset_bottom = 1344.0
+text = "TuffPenguin"
+label_settings = SubResource("LabelSettings_d0i8g")
+
+[node name="title" type="Label" parent="CanvasLayer/credits2" unique_id=918077779]
+offset_left = -171.0
+offset_top = 5.0
+offset_right = 207.0
+offset_bottom = 236.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("37_8c6tb")
+theme_override_font_sizes/font_size = 48
+text = "Button Masher
+
+"
+label_settings = SubResource("LabelSettings_l3teo")
+horizontal_alignment = 1
+
+[node name="createdby" type="Label" parent="CanvasLayer/credits2" unique_id=409304698]
+offset_left = -162.0
+offset_top = 169.0
+offset_right = 201.0
+offset_bottom = 220.0
+text = "Created By Deat2233"
+label_settings = SubResource("LabelSettings_6pstb")
+horizontal_alignment = 1
+
+[node name="createdby3" type="Label" parent="CanvasLayer/credits2" unique_id=2014274159]
+offset_left = -87.0
+offset_top = 249.0
+offset_right = 115.0
+offset_bottom = 283.0
+text = "Lead Game Designer
+-----
+Lead Programmer
+-----
+3D Artist
+-----
+Lead Sound Designer"
+label_settings = SubResource("LabelSettings_h5l56")
+horizontal_alignment = 1
+
+[node name="Label" type="Label" parent="CanvasLayer/credits2" unique_id=1505049534]
+offset_left = -139.0
+offset_top = 1250.0
+offset_right = 155.0
+offset_bottom = 1301.0
+text = "Creative Support"
+label_settings = SubResource("LabelSettings_83log")
+
+[node name="Label3" type="Label" parent="CanvasLayer/credits2" unique_id=1045682946]
+offset_left = -134.0
+offset_top = 648.0
+offset_right = 181.0
+offset_bottom = 699.0
+text = "Third Party Assets"
+label_settings = SubResource("LabelSettings_jn0of")
+
+[node name="Label4" type="Label" parent="CanvasLayer/credits2" unique_id=626044788]
+offset_left = -224.0
+offset_top = 711.0
+offset_right = 261.0
+offset_bottom = 1005.0
+text = "3D Models:
+
+ KayKit: mini-game Variety Pack by Kay Lousberg
+
+Prototype Bits asset pack by Kay Lousberg
+
+Forest Nature Pack by Kay Lousberg
+
+Adventurers Character Pack by Kay Lousberg
+-----
+Music:
+
+Mike Sheldon - 1 track"
+label_settings = SubResource("LabelSettings_dxo2u")
+horizontal_alignment = 1
+
+[node name="Label5" type="Label" parent="CanvasLayer/credits2" unique_id=2045355416]
+offset_left = -55.0
+offset_top = 1465.0
+offset_right = 58.0
+offset_bottom = 1516.0
+text = "Engine"
+label_settings = SubResource("LabelSettings_o4dww")
+
+[node name="Label6" type="Label" parent="CanvasLayer/credits2" unique_id=1957278402]
+offset_left = -93.0
+offset_top = 1539.0
+offset_right = 97.0
+offset_bottom = 1569.0
+text = "Godot Engine V4.7.2"
+label_settings = SubResource("LabelSettings_lr7k0")
+
+[node name="Label7" type="Label" parent="CanvasLayer/credits2" unique_id=1625495375]
+offset_left = -99.0
+offset_top = 1679.0
+offset_right = 139.0
+offset_bottom = 1709.0
+text = "Thanks For Playing! 😊"
+label_settings = SubResource("LabelSettings_lr7k0")
+
+[node name="Timer" type="Timer" parent="CanvasLayer" unique_id=1249143216]
+one_shot = true
+
+[node name="Label3D" type="Label3D" parent="." unique_id=1684983632]
+transform = Transform3D(0.38, 0, 0, 0, 0.38, 0, 0, 0, 0.38, 0, 2.9348686, 0)
+billboard = 2
+text = "Button Masher"
+font = ExtResource("37_8c6tb")
+font_size = 256
+outline_size = 52
+
+[node name="slingshot1" parent="." unique_id=951690839 instance=ExtResource("38_nahvl")]
+transform = Transform3D(0.04553854, 0.07081469, 0.03180444, 0.001599992, 0.036008835, -0.082467, -0.07761236, 0.042292364, 0.016960965, -0.8979441, 1.193317, -0.6026343)
+
+[node name="dave" parent="." unique_id=422860767 instance=ExtResource("39_h5l56")]
+transform = Transform3D(0.0056511452, 0, 0.08982241, 0, 0.09, 0, -0.08982241, 0, 0.0056511452, -1.9183654, 1.052631, 1.2566338)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2037270691]
+libraries/ = SubResource("AnimationLibrary_6uhfg")
+
+[node name="Blip" type="AudioStreamPlayer" parent="." unique_id=1427894545]
+stream = ExtResource("40_hjn1q")
+
+[node name="levels_timer" type="Timer" parent="." unique_id=1677181721]
+one_shot = true
+
+[connection signal="button_up" from="CanvasLayer/play" to="." method="_on_play_button_up"]
+[connection signal="button_up" from="CanvasLayer/quit" to="." method="_on_quit_button_up"]
+[connection signal="button_up" from="CanvasLayer/levels" to="." method="_on_levels_button_up"]
+[connection signal="button_up" from="CanvasLayer/credits" to="." method="_on_credits_button_up"]
+[connection signal="timeout" from="CanvasLayer/Timer" to="." method="_on_timer_timeout"]
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]
+[connection signal="timeout" from="levels_timer" to="." method="_on_levels_timer_timeout"]
+
+[editable path="tileLarge_forest_gltf"]
+[editable path="button"]

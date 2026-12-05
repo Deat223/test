@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://b2n6gwk6gtwb7"]
+
+[ext_resource type="Script" uid="uid://dt8if0586vi5x" path="res://scripts/bullet.gd" id="1_mkf8s"]
+[ext_resource type="AudioStream" uid="uid://bcitm24ycwpwd" path="res://assets/sound/hit.mp3" id="2_y25gk"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_l5glv"]
+friction = 0.0
+bounce = 1.0
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_fdm2o"]
+radius = 0.030272145
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_6pstb"]
+radius = 0.10793881
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jyhfs"]
+metallic = 0.19
+metallic_specular = 1.0
+roughness = 0.16
+refraction_scale = 0.07
+
+[sub_resource type="SphereMesh" id="SphereMesh_l3teo"]
+radius = 0.03
+height = 0.06
+
+[node name="bullet" type="RigidBody3D" unique_id=1608563366 groups=["bullet"]]
+collision_layer = 2
+physics_material_override = SubResource("PhysicsMaterial_l5glv")
+gravity_scale = 0.0
+script = ExtResource("1_mkf8s")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1849658241]
+shape = SubResource("SphereShape3D_fdm2o")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=1303021431]
+stream = ExtResource("2_y25gk")
+volume_db = -23.04
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1165480228 groups=["bullet"]]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1419976261]
+shape = SubResource("SphereShape3D_6pstb")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Area3D" unique_id=42735208]
+material_override = SubResource("StandardMaterial3D_jyhfs")
+mesh = SubResource("SphereMesh_l3teo")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]

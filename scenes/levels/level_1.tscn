@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://dl5e2ra4cwfx4"]
+
+[ext_resource type="PackedScene" uid="uid://dha0tgmhgnjoe" path="res://scenes/levels/level_small.tscn" id="1_ksju7"]
+[ext_resource type="PackedScene" uid="uid://ckma8caaqx5jd" path="res://scenes/button.tscn" id="4_x42e6"]
+[ext_resource type="PackedScene" uid="uid://t10vcprm0byb" path="res://assets/3d_assets/KayKit_Prototype_Bits_1.1_FREE/KayKit_Prototype_Bits_1.1_FREE/Assets/gltf/target_stand_B.gltf" id="7_s8va5"]
+
+[node name="level_1" unique_id=1292004734 instance=ExtResource("1_ksju7")]
+
+[node name="door" parent="world/objects" parent_id_path=PackedInt32Array(119154484) index="0" unique_id=950956099]
+button_num = 1
+
+[node name="target_stand_B2" parent="." index="4" unique_id=608400882 instance=ExtResource("7_s8va5")]
+transform = Transform3D(0.89191246, 0, 0.45220813, 0, 1, 0, -0.45220813, 0, 0.89191246, -1.7566521, -0.01275444, -0.15072107)
+
+[node name="button" parent="." index="5" unique_id=1176269185 instance=ExtResource("4_x42e6")]
+transform = Transform3D(-1.9570535e-08, 0.44772172, -0.89417297, -1, -4.371139e-08, 0, -3.9085542e-08, 0.89417297, 0.44772172, -1.6448228, 1.5071212, 0.021429092)
+
+[node name="text_board" parent="." index="6" unique_id=1173148605]
+transform = Transform3D(0.9468324, 0, -0.32172725, 0, 0.825, 0, 0.32172725, 0, 0.9468324, 0.96284366, -0.012754202, -0.46428537)
+
+[node name="front_text" parent="text_board" index="1" unique_id=1764758555]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0268614, 2.4207635, 0.29240245)
+text = "Welcome To The Bullet Masher Training Grounds!
+-----
+Your Only Goal As A Test Subject Is To press Buttons.
+-----
+If You Ever Get Stuck And Can't Beat A Level, There Are Hints On The Back Of Each Board
+"
+
+[node name="back_text" parent="text_board" index="2" unique_id=1174956832]
+transform = Transform3D(-1, 0, 1.4901161e-07, 0, 1, 0, -1.4901161e-07, 0, -1, 1.0248477, 2.0992458, -0.26416183)
+text = "Good Job On Finding The Hints.
+-----
+If You Are Stuck On This Level All You Need To Do Is Use Your Left Mouse Button To Shoot Your Slingshot At The Button"
+
+[editable path="deco2/tileLarge_forest_gltf"]

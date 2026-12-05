@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://dua42r2w7t3ky"]
+
+[ext_resource type="Script" uid="uid://ivxrdce2uvvc" path="res://scripts/music_player.gd" id="1_h7hmc"]
+[ext_resource type="AudioStream" uid="uid://chnai2x06fhbn" path="res://assets/music/andriih-elevator-elevator-music-599228.mp3" id="1_jakdj"]
+[ext_resource type="AudioStream" uid="uid://dj2ymapr5mswg" path="res://assets/music/maksymmalko-jazz-lounge-elevator-music-403470.mp3" id="2_h7hmc"]
+[ext_resource type="AudioStream" uid="uid://b7lmo3iwou36g" path="res://assets/music/mike-sheldon-background-jazz.mp3" id="3_k0j81"]
+[ext_resource type="AudioStream" uid="uid://b7msos4j7em4g" path="res://assets/music/mirostar-lounge-jazz-elevator-music-524107.mp3" id="4_1bqu1"]
+[ext_resource type="AudioStream" uid="uid://chmnvqd843p0u" path="res://assets/music/starostin-lounge-jazz-elevator-music-489965.mp3" id="5_wcrh0"]
+[ext_resource type="AudioStream" uid="uid://b2hocxuicc68e" path="res://assets/music/tatamusic-hotel-elevator-music-490847.mp3" id="6_ina14"]
+
+[node name="music_player" type="Node3D" unique_id=917879458]
+script = ExtResource("1_h7hmc")
+
+[node name="music1" type="AudioStreamPlayer" parent="." unique_id=1119916911]
+stream = ExtResource("1_jakdj")
+volume_db = -25.999
+
+[node name="music2" type="AudioStreamPlayer" parent="." unique_id=995386067]
+stream = ExtResource("2_h7hmc")
+volume_db = -25.999
+
+[node name="music3" type="AudioStreamPlayer" parent="." unique_id=100847729]
+stream = ExtResource("3_k0j81")
+volume_db = -25.999
+
+[node name="music4" type="AudioStreamPlayer" parent="." unique_id=510937535]
+stream = ExtResource("4_1bqu1")
+volume_db = -25.999
+
+[node name="music5" type="AudioStreamPlayer" parent="." unique_id=177218958]
+stream = ExtResource("5_wcrh0")
+volume_db = -25.999
+
+[node name="music6" type="AudioStreamPlayer" parent="." unique_id=250281636]
+stream = ExtResource("6_ina14")
+volume_db = -25.999
+
+[node name="Timer" type="Timer" parent="." unique_id=1098692467]
+one_shot = true
+
+[connection signal="finished" from="music1" to="." method="_on_music_1_finished"]
+[connection signal="finished" from="music2" to="." method="_on_music_2_finished"]
+[connection signal="finished" from="music3" to="." method="_on_music_3_finished"]
+[connection signal="finished" from="music4" to="." method="_on_music_4_finished"]
+[connection signal="finished" from="music5" to="." method="_on_music_5_finished"]
+[connection signal="finished" from="music6" to="." method="_on_music_6_finished"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

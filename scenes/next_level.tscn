@@ -1,0 +1,144 @@
+[gd_scene format=3 uid="uid://d1j5rx1b7awtt"]
+
+[ext_resource type="Script" uid="uid://dfd5euu78ay6x" path="res://scripts/next_level.gd" id="1_sd4vo"]
+[ext_resource type="PackedScene" uid="uid://pnovnh3jtiot" path="res://assets/3d_assets/door.glb" id="3_e8fy2"]
+[ext_resource type="PackedScene" uid="uid://dtnptqi3gcjn6" path="res://assets/3d_assets/KayKit_Prototype_Bits_1.1_FREE/KayKit_Prototype_Bits_1.1_FREE/Assets/gltf/Wall_Half.gltf" id="4_il65w"]
+[ext_resource type="PackedScene" uid="uid://ctkikr25julqe" path="res://assets/3d_assets/KayKit_Prototype_Bits_1.1_FREE/KayKit_Prototype_Bits_1.1_FREE/Assets/gltf/Wall_Doorway.gltf" id="4_wlp6t"]
+[ext_resource type="PackedScene" uid="uid://dcqlge6a038cf" path="res://assets/3d_assets/KayKit_Prototype_Bits_1.1_FREE/KayKit_Prototype_Bits_1.1_FREE/Assets/gltf/Floor.gltf" id="5_jymac"]
+[ext_resource type="AudioStream" uid="uid://dj53npkm4n5sp" path="res://assets/sound/dragon-studio-heavy-door-unlocking-515258.mp3" id="6_jymac"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6pstb"]
+size = Vector3(2.3794403, 3.4928284, 2.0450106)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_il65w"]
+albedo_color = Color(0.3764706, 0.42745098, 0.44705883, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nlao2"]
+albedo_color = Color(0.38039216, 0.43137255, 0.4509804, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jymac"]
+albedo_color = Color(0.31764707, 0.34901962, 0.37254903, 1)
+
+[sub_resource type="Animation" id="Animation_hpvv5"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Cube_004:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(5.5, -0.5, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_uvdjg"]
+resource_name = "close"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Cube_004:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(2.37, 0.258),
+"update": 0,
+"values": [Vector3(5.5, 18, 0), Vector3(5.5, -0.5, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_83dcw"]
+resource_name = "open"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Cube_004:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(2.3784149, 0.2588163),
+"update": 0,
+"values": [Vector3(5.5, -0.5, 0), Vector3(5.5, 18, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_wlp6t"]
+_data = {
+&"RESET": SubResource("Animation_hpvv5"),
+&"close": SubResource("Animation_uvdjg"),
+&"open": SubResource("Animation_83dcw")
+}
+
+[node name="nextLevel" type="Node3D" unique_id=1325850359]
+script = ExtResource("1_sd4vo")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=848007011]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=674564559]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012702942, 1.8296223, 0.089864254)
+shape = SubResource("BoxShape3D_6pstb")
+
+[node name="door" parent="." unique_id=798604336 instance=ExtResource("3_e8fy2")]
+transform = Transform3D(0.16, 0, 0, 0, 0.15, 0, 0, 0, 0.16, -0.93440306, 1.5084952, -1.46)
+
+[node name="Cube" parent="door" index="0" unique_id=2017368098]
+material_override = SubResource("StandardMaterial3D_il65w")
+
+[node name="Cube_001" parent="door" index="1" unique_id=1787106900]
+material_override = SubResource("StandardMaterial3D_il65w")
+
+[node name="Cube_002" parent="door" index="2" unique_id=1078965539]
+material_override = SubResource("StandardMaterial3D_il65w")
+
+[node name="Cube_003" parent="door" index="3" unique_id=1105060978]
+material_override = SubResource("StandardMaterial3D_nlao2")
+
+[node name="Cube_004" parent="door" index="4" unique_id=1707304104]
+transform = Transform3D(5, 0, 0, 0, 9.52, 0, 0, 0, 0.40000004, 5.5, -0.5, 0)
+material_override = SubResource("StandardMaterial3D_jymac")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="door" unique_id=1595665575]
+libraries/ = SubResource("AnimationLibrary_wlp6t")
+
+[node name="Wall_Doorway2" parent="." unique_id=2144939946 instance=ExtResource("4_wlp6t")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -0.012310088, 2.3841858e-07, -1.2396197)
+
+[node name="Wall_Half2" parent="." unique_id=1743193740 instance=ExtResource("4_il65w")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.5444016, -0.0029451884, -1.2570827)
+
+[node name="Wall_Half3" parent="." unique_id=833730237 instance=ExtResource("4_il65w")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.5444016, -0.0029451884, -0.5088812)
+
+[node name="Wall_Half4" parent="." unique_id=1756272441 instance=ExtResource("4_il65w")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, -1.5411716, -0.0029451884, 1.4911188)
+
+[node name="Wall_Half5" parent="." unique_id=2000361121 instance=ExtResource("4_il65w")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, -1.5411716, -0.0029451884, 0.7429173)
+
+[node name="Wall_Half6" parent="." unique_id=1930223819 instance=ExtResource("4_il65w")]
+transform = Transform3D(-1, 0, 8.742277e-08, 0, 1, 0, -8.742277e-08, 0, -1, 1.4644835, -0.0029451884, 1.5282524)
+
+[node name="Wall_Half7" parent="." unique_id=1148374867 instance=ExtResource("4_il65w")]
+transform = Transform3D(-1, 0, 8.742277e-08, 0, 1, 0, -8.742277e-08, 0, -1, 0.52928424, -0.0029451884, 1.5282524)
+
+[node name="Floor2" parent="." unique_id=239627285 instance=ExtResource("5_jymac")]
+transform = Transform3D(0.66847175, 0, 0, 0, 1, 0, 0, 0, 0.646957, 0.029967546, 3.2593904, 0.111078024)
+
+[node name="Floor3" parent="." unique_id=847976209 instance=ExtResource("5_jymac")]
+transform = Transform3D(0.787, 0, 0, 0, 1, 0, 0, 0, 0.831, 0.029967546, -0.5006187, 0.29009813)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1983400100]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1777773, 0)
+shadow_enabled = true
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=1034589291]
+stream = ExtResource("6_jymac")
+volume_db = -29.44
+max_polyphony = 4
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
+
+[editable path="door"]
+[editable path="Wall_Doorway2"]

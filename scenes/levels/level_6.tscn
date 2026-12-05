@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cdaf2d0i611jc"]
+
+[ext_resource type="PackedScene" uid="uid://dha0tgmhgnjoe" path="res://scenes/levels/level_small.tscn" id="1_gfuhv"]
+[ext_resource type="PackedScene" uid="uid://ckma8caaqx5jd" path="res://scenes/button.tscn" id="4_741xk"]
+[ext_resource type="PackedScene" uid="uid://t10vcprm0byb" path="res://assets/3d_assets/KayKit_Prototype_Bits_1.1_FREE/KayKit_Prototype_Bits_1.1_FREE/Assets/gltf/target_stand_B.gltf" id="6_m5qie"]
+
+[node name="level_6" unique_id=1292004734 instance=ExtResource("1_gfuhv")]
+
+[node name="door" parent="world/objects" parent_id_path=PackedInt32Array(119154484) index="0" unique_id=950956099]
+button_num = 1
+
+[node name="target_stand_B2" parent="world/objects/door" index="5" unique_id=608400882 instance=ExtResource("6_m5qie")]
+transform = Transform3D(0.89191246, 0, 0.45220813, 0, 1, 0, -0.45220813, 0, 0.89191246, -1.7566521, -0.521056, 8.849279)
+
+[node name="button" parent="world/objects/door/target_stand_B2" index="1" unique_id=1176269185 instance=ExtResource("4_741xk")]
+transform = Transform3D(-4.5773874e-10, 0.01047188, -0.99994516, -1, -4.371139e-08, 0, -4.3708997e-08, 0.99994516, 0.01047188, 0.00884521, 1.5071212, 0.18401521)
+covered = true
+
+[node name="front_text" parent="text_board" parent_id_path=PackedInt32Array(1173148605) index="1" unique_id=1764758555]
+text = "Oh No! There Seems To Be A Glass Cover Over The Button.
+-----
+If Only There Was Somthing To Break The Covering."
+
+[node name="back_text" parent="text_board" parent_id_path=PackedInt32Array(1173148605) index="2" unique_id=1174956832]
+transform = Transform3D(-0.99999994, 0, 1.3411045e-07, 0, 0.99999994, 0, -1.3411045e-07, 0, -0.99999994, 1.0248479, 2.1888678, -0.26416183)
+text = "To Break The Glass Cover You Need To Equip Your Breaker Balls.
+-----
+To Equip Your Breaker Balls You Need To Press [3] On Your Keyboard."
+
+[editable path="deco2/tileLarge_forest_gltf"]

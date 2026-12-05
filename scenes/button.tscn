@@ -1,0 +1,199 @@
+[gd_scene format=3 uid="uid://ckma8caaqx5jd"]
+
+[ext_resource type="Script" uid="uid://chrtxw2a2778v" path="res://scripts/button.gd" id="1_mi6dp"]
+[ext_resource type="PackedScene" uid="uid://46ccck3r15wc" path="res://assets/3d_assets/button.glb" id="2_3q610"]
+[ext_resource type="FontFile" uid="uid://cd16yi3aeav4w" path="res://assets/2d_assets/Chonky Bunny.ttf" id="3_3q610"]
+[ext_resource type="AudioStream" uid="uid://bt1h5tuxln5xj" path="res://assets/sound/breaking_glass.mp3" id="4_i7y4x"]
+[ext_resource type="AudioStream" uid="uid://bd5i3tvng3hoc" path="res://assets/sound/button_click.mp3" id="5_1bdt2"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nsrm0"]
+metallic = 0.22
+roughness = 0.2
+
+[sub_resource type="Gradient" id="Gradient_1bdt2"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_1bdt2"]
+gradient = SubResource("Gradient_1bdt2")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qxy0u"]
+transparency = 1
+albedo_color = Color(1, 1, 1, 0.19215687)
+metallic = 0.59
+metallic_specular = 0.39
+roughness = 0.08
+refraction_enabled = true
+refraction_scale = 0.2
+detail_mask = SubResource("GradientTexture2D_1bdt2")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jn0of"]
+size = Vector3(0.21838379, 0.09979248, 0.22363281)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_3q610"]
+height = 0.10586548
+radius = 0.15771484
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6pstb"]
+size = Vector3(0.5605316, 0.032104492, 0.6140747)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_i7y4x"]
+height = 0.17437744
+radius = 0.21435547
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rhj8v"]
+transparency = 1
+albedo_color = Color(1, 1, 1, 0.34901962)
+metallic = 0.49
+metallic_specular = 0.62
+roughness = 0.09
+emission_enabled = true
+emission = Color(0.14406255, 0.14406255, 0.14406255, 1)
+refraction_enabled = true
+refraction_scale = 0.03
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_dxo2u"]
+lifetime_randomness = 0.63
+emission_shape = 1
+emission_sphere_radius = 0.31
+angle_min = -123.19999
+angle_max = 71.40001
+initial_velocity_min = -3.0
+angular_velocity_min = -402.16
+angular_velocity_max = 201.07999
+orbit_velocity_min = -0.5949999
+orbit_velocity_max = 9.49949e-08
+gravity = Vector3(0, -9.805, 0)
+scale_max = 3.0
+
+[sub_resource type="BoxMesh" id="BoxMesh_35iu0"]
+size = Vector3(0.01, 0.01, 0.01)
+
+[sub_resource type="Animation" id="Animation_3q610"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("button/Cylinder:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-1.507495e-08, 0.3576871, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_i7y4x"]
+resource_name = "press"
+length = 0.26666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("button/Cylinder:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.16666667, 0.26666668),
+"transitions": PackedFloat32Array(0.26794344, 1.3660382, 4.924578),
+"update": 0,
+"values": [Vector3(-1.507495e-08, 0.3576871, 0), Vector3(1.9733822e-08, -0.43864474, 0), Vector3(1.2080482e-08, -0.26355675, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_1bdt2"]
+resource_name = "unpress"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("button/Cylinder:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.26666668),
+"transitions": PackedFloat32Array(0.2871746, 1.5691684, 6.2766724),
+"update": 0,
+"values": [Vector3(1.2080482e-08, -0.26355675, 0), Vector3(1.9261813e-08, -0.42784646, 0), Vector3(-1.4285304e-08, 0.3396222, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_8m7bo"]
+_data = {
+&"RESET": SubResource("Animation_3q610"),
+&"press": SubResource("Animation_i7y4x"),
+&"unpress": SubResource("Animation_1bdt2")
+}
+
+[node name="button" type="Node3D" unique_id=1176269185]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 0)
+script = ExtResource("1_mi6dp")
+
+[node name="button" parent="." unique_id=1576011923 instance=ExtResource("2_3q610")]
+transform = Transform3D(0.13, 0, 0, 0, 0.13, 0, 0, 0, 0.13, 0, 0, 0)
+
+[node name="Cylinder" parent="button" index="0" unique_id=1228190740]
+transform = Transform3D(1, 1.2434498e-14, 0, -2.1316282e-14, 0.40000004, 0, 0, 0, 1, -1.507495e-08, 0.3576871, 0)
+material_override = SubResource("StandardMaterial3D_nsrm0")
+
+[node name="Cylinder_003" parent="button" index="3" unique_id=1316811309]
+material_override = SubResource("StandardMaterial3D_qxy0u")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=2110763101]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=955385669]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0020141602, 0.0014953613, -0.0014648438)
+shape = SubResource("BoxShape3D_jn0of")
+
+[node name="button_collision" type="Area3D" parent="." unique_id=1850974467]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="button_collision" unique_id=2059629498]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00073241995, 0.04706925, 0.0012311935)
+shape = SubResource("CylinderShape3D_3q610")
+
+[node name="collision" type="StaticBody3D" parent="." unique_id=1497100392]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="collision" unique_id=1698959313]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0052261353, -0.06304932, 0.003692627)
+shape = SubResource("BoxShape3D_6pstb")
+
+[node name="button_case" type="Area3D" parent="." unique_id=863502664]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="button_case" unique_id=1276918797]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.004692077, 0.027862549, 0.007446289)
+shape = SubResource("CylinderShape3D_i7y4x")
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=2090667494]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09458855, -0.004960716)
+material_override = SubResource("StandardMaterial3D_rhj8v")
+emitting = false
+amount = 106
+lifetime = 1.5
+one_shot = true
+explosiveness = 1.0
+randomness = 1.0
+process_material = SubResource("ParticleProcessMaterial_dxo2u")
+draw_pass_1 = SubResource("BoxMesh_35iu0")
+
+[node name="timer_label" type="Label3D" parent="." unique_id=1948730461]
+transform = Transform3D(-4.371139e-08, -0.99999994, -4.3711385e-08, 0, -4.371138e-08, 0.9999999, -0.99999994, 4.371138e-08, 1.9106853e-15, -0.4153633, 0, 0)
+font = ExtResource("3_3q610")
+
+[node name="Timer" type="Timer" parent="." unique_id=761729718]
+one_shot = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=583604831]
+libraries/ = SubResource("AnimationLibrary_8m7bo")
+
+[node name="glass_breaking" type="AudioStreamPlayer3D" parent="." unique_id=335027500]
+stream = ExtResource("4_i7y4x")
+volume_db = -16.0
+pitch_scale = 1.35
+attenuation_filter_cutoff_hz = 20500.0
+
+[node name="button_click" type="AudioStreamPlayer3D" parent="." unique_id=1208471252]
+stream = ExtResource("5_1bdt2")
+volume_db = -16.0
+pitch_scale = 1.35
+attenuation_filter_cutoff_hz = 20500.0
+
+[connection signal="area_entered" from="button_collision" to="." method="_on_button_collision_area_entered"]
+[connection signal="area_entered" from="button_case" to="." method="_on_button_case_area_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+
+[editable path="button"]

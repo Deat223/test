@@ -1,0 +1,101 @@
+[gd_scene format=3 uid="uid://ckhc2qtkwbgio"]
+
+[ext_resource type="PackedScene" uid="uid://c8uu5cnun5867" path="res://scenes/levels/level_big.tscn" id="1_j2425"]
+[ext_resource type="PackedScene" uid="uid://bxbm6wl1i2r23" path="res://assets/3d_assets/KayKit_Prototype_Bits_1.1_FREE/KayKit_Prototype_Bits_1.1_FREE/Assets/gltf/Wall.gltf" id="2_g2h2n"]
+[ext_resource type="PackedScene" uid="uid://ckma8caaqx5jd" path="res://scenes/button.tscn" id="5_qpwj6"]
+
+[node name="level_2" unique_id=64214337 instance=ExtResource("1_j2425")]
+
+[node name="Wall2" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="43" unique_id=1401788798 instance=ExtResource("2_g2h2n")]
+transform = Transform3D(1, 0, 0, 0, 0.505, 0, 0, 0, 1, 8, 0, 6)
+
+[node name="Wall7" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="44" unique_id=1470234058 instance=ExtResource("2_g2h2n")]
+transform = Transform3D(1, 0, 0, 0, 0.505, 0, 0, 0, 1, 16, 0, 6)
+
+[node name="Wall22" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="45" unique_id=1037284404 instance=ExtResource("2_g2h2n")]
+transform = Transform3D(1, 0, 0, 0, 0.5, 0, 0, 0, 1, 2, 0, 2)
+
+[node name="Wall23" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="46" unique_id=205875236 instance=ExtResource("2_g2h2n")]
+transform = Transform3D(1, 0, 0, 0, 0.5, 0, 0, 0, 1, 16, 0, 10)
+
+[node name="Wall24" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="47" unique_id=766851792 instance=ExtResource("2_g2h2n")]
+transform = Transform3D(1, 0, 0, 0, 0.5, 0, 0, 0, 1, 10, 0, 10)
+
+[node name="Wall25" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="48" unique_id=253868873 instance=ExtResource("2_g2h2n")]
+transform = Transform3D(1, 0, 0, 0, 0.5, 0, 0, 0, 1, 4, 0, 10)
+
+[node name="Wall26" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="49" unique_id=358710050 instance=ExtResource("2_g2h2n")]
+transform = Transform3D(1, 0, 0, 0, 0.5, 0, 0, 0, 1, 9, 0, 13)
+
+[node name="Wall27" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="50" unique_id=1738035947 instance=ExtResource("2_g2h2n")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 0.5, 0, 1, 0, -4.371139e-08, 14, 0, 16)
+
+[node name="Wall28" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="51" unique_id=728905263 instance=ExtResource("2_g2h2n")]
+transform = Transform3D(1, 0, 0, 0, 0.5, 0, 0, 0, 1, 0, 0, 10)
+
+[node name="Wall29" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="52" unique_id=1674448396 instance=ExtResource("2_g2h2n")]
+transform = Transform3D(1, 0, 0, 0, 0.5, 0, 0, 0, 1, 4, 0, 6)
+
+[node name="Wall30" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="53" unique_id=838294416 instance=ExtResource("2_g2h2n")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 0.5, 0, 1, 0, -4.371139e-08, 4, 0, 8)
+
+[node name="Wall31" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="54" unique_id=673563806 instance=ExtResource("2_g2h2n")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 0.5, 0, 1, 0, -4.371139e-08, 4, 0, 4)
+
+[node name="Wall32" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="55" unique_id=1639066289 instance=ExtResource("2_g2h2n")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 0.5, 0, 1, 0, -4.371139e-08, 12, 0, 8)
+
+[node name="Wall33" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="56" unique_id=1601267902 instance=ExtResource("2_g2h2n")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 0.5, 0, 1, 0, -4.371139e-08, 12, 0, 4)
+
+[node name="Wall34" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="57" unique_id=5188075 instance=ExtResource("2_g2h2n")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 0.5, 0, 1, 0, -4.371139e-08, 14, 0, 4)
+
+[node name="Wall35" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="58" unique_id=1027800443 instance=ExtResource("2_g2h2n")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 0.5, 0, 1, 0, -4.371139e-08, 14, 0, 10)
+
+[node name="Wall36" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="59" unique_id=2104653409 instance=ExtResource("2_g2h2n")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 0.5, 0, 1, 0, -4.371139e-08, 8, 0, 11)
+
+[node name="Wall37" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="60" unique_id=788534838 instance=ExtResource("2_g2h2n")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 0.5, 0, 1, 0, -4.371139e-08, 1, 0, 12)
+
+[node name="Wall38" parent="walls" parent_id_path=PackedInt32Array(1048892694) index="61" unique_id=2049608887 instance=ExtResource("2_g2h2n")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 0.5, 0, 1, 0, -4.371139e-08, 4, 0, 12)
+
+[node name="door" parent="." index="3" unique_id=950956099]
+button_num = 6
+
+[node name="front_text" parent="text_board" parent_id_path=PackedInt32Array(1173148605) index="1" unique_id=766242888]
+text = "Each Level Can Have More Than One Button.
+-----
+Once All Buttons Are Pressed You Can Move On To The Next Level.
+"
+
+[node name="back_text" parent="text_board" parent_id_path=PackedInt32Array(1173148605) index="2" unique_id=1568881935]
+transform = Transform3D(-1, 0, 1.4901161e-07, 0, 1, 0, -1.4901161e-07, 0, -1, 1.024848, 2.1025445, -0.26416183)
+text = "This Level Is Very Easy.
+-----
+All You Need To Do Is Look Around The Testing Room To Locate All Six Buttons.
+-----
+Good Luck!"
+
+[node name="button" parent="." index="8" unique_id=1176269185 instance=ExtResource("5_qpwj6")]
+transform = Transform3D(1.9106855e-15, -4.371139e-08, 1, -1, -4.371139e-08, 0, 4.371139e-08, -1, -4.371139e-08, 9.239498, 1.4516337, 9.657121)
+
+[node name="button2" parent="." index="9" unique_id=270080063 instance=ExtResource("5_qpwj6")]
+transform = Transform3D(1.9106855e-15, -4.371139e-08, -1, -1, -4.371139e-08, 0, -4.371139e-08, 1, -4.371139e-08, 2.9863727, 1.4356724, 6.3390617)
+
+[node name="button3" parent="." index="10" unique_id=828879213 instance=ExtResource("5_qpwj6")]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, 14.359463, 1.4300483, 8.916013)
+
+[node name="button6" parent="." index="11" unique_id=2085596544 instance=ExtResource("5_qpwj6")]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, 14.359463, 1.4300483, 3.925459)
+
+[node name="button4" parent="." index="12" unique_id=569443000 instance=ExtResource("5_qpwj6")]
+transform = Transform3D(1.9106855e-15, -4.371139e-08, -1, -1, -4.371139e-08, 0, -4.371139e-08, 1, -4.371139e-08, 15.868912, 1.3249593, 10.363548)
+
+[node name="button5" parent="." index="13" unique_id=1918054073 instance=ExtResource("5_qpwj6")]
+transform = Transform3D(4.371139e-08, -1, -8.742278e-08, -1, -4.371139e-08, 0, -3.821371e-15, 8.742278e-08, -1, 3.6603734, 1.2687595, 11.913945)
+
+[editable path="deco/tileLarge_forest_gltf"]

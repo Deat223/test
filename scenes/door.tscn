@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://cf3ppo13xhv7l"]
+
+[ext_resource type="PackedScene" uid="uid://pnovnh3jtiot" path="res://assets/3d_assets/door.glb" id="1_hpvv5"]
+[ext_resource type="Script" uid="uid://bwwnswqhgn0ta" path="res://scripts/door.gd" id="1_uvdjg"]
+[ext_resource type="FontFile" uid="uid://cd16yi3aeav4w" path="res://assets/2d_assets/Chonky Bunny.ttf" id="3_83dcw"]
+[ext_resource type="AudioStream" uid="uid://dj53npkm4n5sp" path="res://assets/sound/dragon-studio-heavy-door-unlocking-515258.mp3" id="4_la1wf"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_il65w"]
+albedo_color = Color(0.3764706, 0.42745098, 0.44705883, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jymac"]
+albedo_color = Color(0.31764707, 0.34901962, 0.37254903, 1)
+
+[sub_resource type="Animation" id="Animation_hpvv5"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Cube_004:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(5.5, -0.5, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_uvdjg"]
+resource_name = "close"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Cube_004:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(2.37, 0.258),
+"update": 0,
+"values": [Vector3(5.5, 18, 0), Vector3(5.5, -0.5, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_83dcw"]
+resource_name = "open"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Cube_004:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(2.3784149, 0.2588163),
+"update": 0,
+"values": [Vector3(5.5, -0.5, 0), Vector3(5.5, 18, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_la1wf"]
+_data = {
+&"RESET": SubResource("Animation_hpvv5"),
+&"close": SubResource("Animation_uvdjg"),
+&"open": SubResource("Animation_83dcw")
+}
+
+[node name="door" type="Node3D" unique_id=950956099]
+script = ExtResource("1_uvdjg")
+
+[node name="door" parent="." unique_id=1150087159 instance=ExtResource("1_hpvv5")]
+transform = Transform3D(0.16, 0, 0, 0, 0.15, 0, 0, 0, 0.16, -1, 1, 0)
+
+[node name="Cube" parent="door" index="0" unique_id=2017368098]
+material_override = SubResource("StandardMaterial3D_il65w")
+
+[node name="Cube_001" parent="door" index="1" unique_id=1787106900]
+material_override = SubResource("StandardMaterial3D_il65w")
+
+[node name="Cube_002" parent="door" index="2" unique_id=1078965539]
+material_override = SubResource("StandardMaterial3D_il65w")
+
+[node name="Cube_003" parent="door" index="3" unique_id=1105060978]
+material_override = SubResource("StandardMaterial3D_il65w")
+
+[node name="Cube_004" parent="door" index="4" unique_id=1707304104]
+transform = Transform3D(5, 0, 0, 0, 9.52, 0, 0, 0, 0.40000004, 5.5, -0.5, 0)
+material_override = SubResource("StandardMaterial3D_jymac")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="door" unique_id=671075322]
+libraries/ = SubResource("AnimationLibrary_la1wf")
+
+[node name="Label3D" type="Label3D" parent="." unique_id=704457313]
+transform = Transform3D(0.29, 0, 0, 0, 0.29, 0, 0, 0, 0.29, -0.131728, 3, 0.12807804)
+text = "Buttons Remaining: 0"
+font = ExtResource("3_83dcw")
+font_size = 256
+outline_size = 52
+
+[node name="Timer" type="Timer" parent="." unique_id=1320258902]
+wait_time = 2.0
+one_shot = true
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=129854871]
+stream = ExtResource("4_la1wf")
+volume_db = -29.44
+max_polyphony = 5
+
+[node name="Timer2" type="Timer" parent="." unique_id=2022019617]
+one_shot = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="Timer2" to="." method="_on_timer_2_timeout"]
+
+[editable path="door"]
